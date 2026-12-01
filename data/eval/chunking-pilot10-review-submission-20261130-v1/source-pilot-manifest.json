@@ -1,0 +1,62 @@
+{
+  "dataset_version": "verified-union-heldout10",
+  "input_manifest_sha256": "6bac19463c7940bedec4da6d6997d98180dea9f10637dec89f638d8a6f0f3556",
+  "parser_version": "hierarchy-v6",
+  "parser_sha256": "a1d3ad328ae4f587b1737654fbf850a6c9f93935540be01f7996d92a4cee3fbf",
+  "parser_mode": "enhanced",
+  "selection_version": "frozen-heldout10-enhanced-v1",
+  "selection_sha256": "fd5b9c9729415167e8590d410a266220a57919ef14c0e70ad2bb5eddae8db8a1",
+  "max_chars": 1800,
+  "document_ids": [
+    "vbpl:184065",
+    "vbpl:139892",
+    "vbpl:25164"
+  ],
+  "document_count": 3,
+  "document_groups": {
+    "vbpl:184065": "amendment",
+    "vbpl:139892": "general",
+    "vbpl:25164": "general"
+  },
+  "attempted_document_ids": [
+    "vbpl:17745",
+    "vbpl:13142",
+    "vbpl:22927",
+    "vbpl:157162",
+    "vbpl:121486",
+    "vbpl:184065",
+    "vbpl:139892",
+    "vbpl:25164",
+    "vbpl:19414",
+    "vbpl:25898"
+  ],
+  "failed_document_ids": [
+    "vbpl:17745",
+    "vbpl:13142",
+    "vbpl:22927",
+    "vbpl:157162",
+    "vbpl:121486",
+    "vbpl:19414",
+    "vbpl:25898"
+  ],
+  "document_splits": {
+    "vbpl:184065": "heldout",
+    "vbpl:139892": "heldout",
+    "vbpl:25164": "heldout"
+  },
+  "elapsed_seconds": 51.95735579985194,
+  "chunk_count": 550,
+  "discovery_chunk_count": 26,
+  "output_sha256": {
+    "chunks.jsonl": "939fbb6d5b812c85fe0dff74aef13b1d96178a9115686d1ccc804560f6187189",
+    "discovery_chunks.jsonl": "2c02afee123dd2f60d66d14fa3c194d377c26231f673616083ed0706850425f3",
+    "documents.jsonl": "c3383df36125053b6445caf9e88ac8741faefb735608cb7d7bcb1811562cc2de",
+    "report.json": "b7346c39ba75dba82ab54cfc3fc0c9a03d7f1b91ea854ec095c5b5ae2faff5ac",
+    "report.md": "36f4df377cea5f2f989a9a5c0160fc95fd493831bb21a0494c46bf6981eadf3c",
+    "review.html": "29bfba58153db670ef332da82cf9db593478d98fdcd5ffdfc2144f4134dc7d49",
+    "sources/01.txt": "dd1d6e475fffa3b9ff86f4c8e0628fec145cd7236c2d95c25a7ea0100b937a2a",
+    "sources/02.txt": "c259ede2fe3e9f8fb1be43ea4aa74d9b32b5c7fd315172868697fd9cad1e7c4b",
+    "sources/03.txt": "5f032ae6f215de3d6a9f7149b2b7e985d1485f807f542e5d85173c99735a01e9",
+    "verified-index.json": "1ca44a28e0f0a02cac2bcefd5b7cbe4b493595fcf2603f94a515fec491ba1184"
+  }
+}

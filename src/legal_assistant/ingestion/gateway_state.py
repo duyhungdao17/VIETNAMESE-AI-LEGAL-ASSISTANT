@@ -53,6 +53,13 @@ class GatewaySyncState:
         )
         self.connection.commit()
 
+    def mark_seen_many(self, source_ids: list[str]) -> None:
+        self.connection.executemany(
+            "INSERT INTO documents(source_id, seen) VALUES (?, 1) ON CONFLICT(source_id) DO UPDATE SET seen = 1",
+            ((source_id,) for source_id in source_ids),
+        )
+        self.connection.commit()
+
     def mark_completed(self, source_id: str) -> None:
         self.connection.execute(
             "INSERT INTO documents(source_id, seen, completed) VALUES (?, 1, 1) ON CONFLICT(source_id) DO UPDATE SET seen = 1, completed = 1",

@@ -1,0 +1,1356 @@
+{
+  "schema_version": "chunking-source-samples-v1",
+  "created_at": "2026-11-18",
+  "selection_file": "data/eval/chunking-pilot10-selection-20261118.json",
+  "selection_sha256": "8d168dd49e3328eaf7a4b21b4ae14e18cab2bbc6799703b0083992bab3fca13a",
+  "reference_index_sha256": "6bac19463c7940bedec4da6d6997d98180dea9f10637dec89f638d8a6f0f3556",
+  "agent_source_audited": true,
+  "human_reviewed": false,
+  "sampled_not_full_accuracy": true,
+  "is_qa_gold": false,
+  "predicted_outputs_inspected": false,
+  "normalization_or_parser_imported": false,
+  "method": "Agent manually selected and labeled raw DOM blocks after fixed document selection; serialization reads raw HTML only. No parser outputs or A/B reports were loaded.",
+  "field_policy": "Only evaluated_fields are scored. Unsupported entries preserve the excerpt and context but do not assert a flat host mapping. Partially supported entries score literal table cells only. quoted_path local labels are source-explicit; quoted target references remain UNRESOLVED. source_text is full BeautifulSoup get_text block; match_text collapses whitespace for later alignment, without invented source offsets.",
+  "sample_count": 30,
+  "document_count": 10,
+  "samples": [
+    {
+      "sample_id": "vbpl-17745-s1",
+      "document_id": "vbpl:17745",
+      "sample_role": "body_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/17745",
+      "source_html_sha256": "3081085005fc78d8b71f38f7794f966d13e29761d3fb2c8d85318a4be9551d1f",
+      "source_html_relative_path": "artifacts/3081085005fc78d8b71f38f7794f966d13e29761d3fb2c8d85318a4be9551d1f.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 13,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "Thông tư này hướng dẫn việc xử phạt vi phạm hành chính trong lĩnh vực tài nguyên nước theo quy định tại Nghị định số 34/2005/NĐ-CP ngày 17 tháng 3 năm 2005 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực tài nguyên nước (sau đâu gọi tắt là Nghị định số 34/2005/NĐ-CP).",
+      "match_text": "Thông tư này hướng dẫn việc xử phạt vi phạm hành chính trong lĩnh vực tài nguyên nước theo quy định tại Nghị định số 34/2005/NĐ-CP ngày 17 tháng 3 năm 2005 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực tài nguyên nước (sau đâu gọi tắt là Nghị định số 34/2005/NĐ-CP).",
+      "expected": {
+        "article": null,
+        "clause": null,
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [],
+      "support_status": "unsupported",
+      "rationale": "Part I section 1 gives scope; no ?i?u host exists. Do not recast the section as an article.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 11,
+          "text": "I. NHỮNG QUY ĐỊNH CHUNG"
+        },
+        {
+          "nonempty_p_or_tr_index": 12,
+          "text": "1. Phạm vi điều chỉnh"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-17745-s2",
+      "document_id": "vbpl:17745",
+      "sample_role": "quote_or_deeper_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/17745",
+      "source_html_sha256": "3081085005fc78d8b71f38f7794f966d13e29761d3fb2c8d85318a4be9551d1f",
+      "source_html_relative_path": "artifacts/3081085005fc78d8b71f38f7794f966d13e29761d3fb2c8d85318a4be9551d1f.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 24,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "a) Cá nhân, tổ chức có hành vi vi phạm hành chính trong lĩnh vực tài nguyên nước nhưng đã áp dụng các biện pháp ngăn chặn, làm giảm mức độ ô nhiễm, suy thoái, cạn kiệt nguồn nước, làm giảm tác hại của hành vi vi phạm ảnh hưởng đến tài nguyên nước, tự nguyện khắc phục hậu quả và bồi thường thiệt hại;",
+      "match_text": "a) Cá nhân, tổ chức có hành vi vi phạm hành chính trong lĩnh vực tài nguyên nước nhưng đã áp dụng các biện pháp ngăn chặn, làm giảm mức độ ô nhiễm, suy thoái, cạn kiệt nguồn nước, làm giảm tác hại của hành vi vi phạm ảnh hưởng đến tài nguyên nước, tự nguyện khắc phục hậu quả và bồi thường thiệt hại;",
+      "expected": {
+        "article": null,
+        "clause": null,
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [],
+      "support_status": "unsupported",
+      "rationale": "Part I section 5, decimal clause 5.1, item a. No ?i?u host; precise article-based citation unsupported.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 22,
+          "text": "5. Tình tiết giảm nhẹ, tình tiết tăng nặng đối với hành vi vi phạm hành chính trong lĩnh vực tài nguyên nước."
+        },
+        {
+          "nonempty_p_or_tr_index": 23,
+          "text": "5.1. Tình tiết giảm nhẹ bao gồm:"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-17745-s3",
+      "document_id": "vbpl:17745",
+      "sample_role": "numeric_table_or_late_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/17745",
+      "source_html_sha256": "3081085005fc78d8b71f38f7794f966d13e29761d3fb2c8d85318a4be9551d1f",
+      "source_html_relative_path": "artifacts/3081085005fc78d8b71f38f7794f966d13e29761d3fb2c8d85318a4be9551d1f.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 631,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "Thông tư này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo.",
+      "match_text": "Thông tư này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo.",
+      "expected": {
+        "article": null,
+        "clause": null,
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [],
+      "support_status": "unsupported",
+      "rationale": "Part V implementation text, not a continuation of any article. No ?i?u host exists.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 630,
+          "text": "V. TỔ CHỨC THỰC HIỆN"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-13142-s1",
+      "document_id": "vbpl:13142",
+      "sample_role": "body_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/13142",
+      "source_html_sha256": "25fee2fd1547165f39982045d51ba7217ba497d774c55c674df54ce8d47e4037",
+      "source_html_relative_path": "artifacts/25fee2fd1547165f39982045d51ba7217ba497d774c55c674df54ce8d47e4037.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 20,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "1. Lâm sản là sản phẩm khai thác từ thực vật rừng, động vật rừng, sinh vật rừng và các bộ phận của chúng.",
+      "match_text": "1. Lâm sản là sản phẩm khai thác từ thực vật rừng, động vật rừng, sinh vật rừng và các bộ phận của chúng.",
+      "expected": {
+        "article": "2",
+        "clause": "1",
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Explicit clause 1 immediately under ?i?u 2.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 19,
+          "text": "Điều 2. Về một số thuật ngữ được sử dụng trong Nghị định"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-13142-s2",
+      "document_id": "vbpl:13142",
+      "sample_role": "quote_or_deeper_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/13142",
+      "source_html_sha256": "25fee2fd1547165f39982045d51ba7217ba497d774c55c674df54ce8d47e4037",
+      "source_html_relative_path": "artifacts/25fee2fd1547165f39982045d51ba7217ba497d774c55c674df54ce8d47e4037.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 24,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "a) Tang vật là lâm sản bị người vi phạm xâm hại.",
+      "match_text": "a) Tang vật là lâm sản bị người vi phạm xâm hại.",
+      "expected": {
+        "article": "2",
+        "clause": "3",
+        "point": "a",
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Explicit a) follows clause 3 under ?i?u 2; cited provisions within prose do not change its host.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 19,
+          "text": "Điều 2. Về một số thuật ngữ được sử dụng trong Nghị định"
+        },
+        {
+          "nonempty_p_or_tr_index": 23,
+          "text": "3. Tang vật, phương tiện vi phạm hành chính bao gồm:"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-13142-s3",
+      "document_id": "vbpl:13142",
+      "sample_role": "numeric_table_or_late_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/13142",
+      "source_html_sha256": "25fee2fd1547165f39982045d51ba7217ba497d774c55c674df54ce8d47e4037",
+      "source_html_relative_path": "artifacts/25fee2fd1547165f39982045d51ba7217ba497d774c55c674df54ce8d47e4037.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 566,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "Điều 52 . Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+      "match_text": "Điều 52 . Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+      "expected": {
+        "article": "52",
+        "clause": null,
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Late ?i?u 52 contains its own operative text and no clause label.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 560,
+          "text": "Chương VII"
+        },
+        {
+          "nonempty_p_or_tr_index": 561,
+          "text": "ĐIỀU KHOẢN THI HÀNH"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-22927-s1",
+      "document_id": "vbpl:22927",
+      "sample_role": "body_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/22927",
+      "source_html_sha256": "89992dc6c0995bf955f32ebb826af521a515a245f839526c0e21591baf0ea51a",
+      "source_html_relative_path": "artifacts/89992dc6c0995bf955f32ebb826af521a515a245f839526c0e21591baf0ea51a.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 8,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "Điều 1. Ban hành kèm theo Quyết định này Quy chế tổ chức và hoạt động của Hội đồng quốc gia về tài nguyên nước.",
+      "match_text": "Điều 1. Ban hành kèm theo Quyết định này Quy chế tổ chức và hoạt động của Hội đồng quốc gia về tài nguyên nước.",
+      "expected": {
+        "article": "1",
+        "clause": null,
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Issuing decision ?i?u 1 precedes the attached QUY CH?; this sample belongs to the decision.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 7,
+          "text": "Xét đề nghị của Chủ tịch Hội đồng quốc gia về tài nguyên nước,"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-22927-s2",
+      "document_id": "vbpl:22927",
+      "sample_role": "quote_or_deeper_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/22927",
+      "source_html_sha256": "89992dc6c0995bf955f32ebb826af521a515a245f839526c0e21591baf0ea51a",
+      "source_html_relative_path": "artifacts/89992dc6c0995bf955f32ebb826af521a515a245f839526c0e21591baf0ea51a.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 14,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "1. Tư vấn về chiến lược, chính sách tài nguyên nước quốc gia;",
+      "match_text": "1. Tư vấn về chiến lược, chính sách tài nguyên nước quốc gia;",
+      "expected": {
+        "article": null,
+        "clause": null,
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [],
+      "support_status": "unsupported",
+      "rationale": "Attached QUY CH? restarts ?i?u 1, clause 1; the flat document/article path cannot uniquely distinguish it from the issuing decision. Local labels: attached article 1 clause 1.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 11,
+          "text": "QUY CHẾ"
+        },
+        {
+          "nonempty_p_or_tr_index": 12,
+          "text": "TỔ CHỨC VÀ HOẠT ĐỘNG CỦA HỘI ĐỒNG QUỐC GIA VỀ TÀI NGUYÊN NƯỚC (Ban hành kèm theo Quyết định số 99 /2001/QĐ-TTg ngày 28 tháng 6 năm 2001 của Thủ tướng Chính phủ)"
+        },
+        {
+          "nonempty_p_or_tr_index": 13,
+          "text": "Điều 1. Hội đồng quốc gia về tài nguyên nước có nhiệm vụ tư vấn giúp Chính phủ trong những quyết định quan trọng về tài nguyên nước thuộc nhiệm vụ, quyền hạn của Chính phủ:"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-22927-s3",
+      "document_id": "vbpl:22927",
+      "sample_role": "numeric_table_or_late_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/22927",
+      "source_html_sha256": "89992dc6c0995bf955f32ebb826af521a515a245f839526c0e21591baf0ea51a",
+      "source_html_relative_path": "artifacts/89992dc6c0995bf955f32ebb826af521a515a245f839526c0e21591baf0ea51a.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 69,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "Điều 14. Việc sửa đổi, bổ sung Quy chế này do Hội đồng quốc gia về tài nguyên nước thảo luận và báo cáo Thủ tướng Chính phủ xem xét, quyết định.",
+      "match_text": "Điều 14. Việc sửa đổi, bổ sung Quy chế này do Hội đồng quốc gia về tài nguyên nước thảo luận và báo cáo Thủ tướng Chính phủ xem xét, quyết định.",
+      "expected": {
+        "article": null,
+        "clause": null,
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [],
+      "support_status": "unsupported",
+      "rationale": "Attached QUY CH? ?i?u 14 is clear locally, but attachment namespace is absent from the flat article identity. Do not silently remap to issuing-decision article 14.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 11,
+          "text": "QUY CHẾ"
+        },
+        {
+          "nonempty_p_or_tr_index": 12,
+          "text": "TỔ CHỨC VÀ HOẠT ĐỘNG CỦA HỘI ĐỒNG QUỐC GIA VỀ TÀI NGUYÊN NƯỚC (Ban hành kèm theo Quyết định số 99 /2001/QĐ-TTg ngày 28 tháng 6 năm 2001 của Thủ tướng Chính phủ)"
+        },
+        {
+          "nonempty_p_or_tr_index": 68,
+          "text": "Điều 13. Hàng năm khi cần thay đổi đại diện của mình là ủy viên thường xuyên của Hội đồng, các Bộ, ngành đề nghị bằng văn bản gửi Chủ tịch Hội đồng xem xét, quyết định."
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-157162-s1",
+      "document_id": "vbpl:157162",
+      "sample_role": "body_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/157162",
+      "source_html_sha256": "081b46ab6653878e2d84a941227c91587317aef2167fc2993bb972f4b21bd05e",
+      "source_html_relative_path": "artifacts/081b46ab6653878e2d84a941227c91587317aef2167fc2993bb972f4b21bd05e.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 21,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về an toàn chai LPG composite. Ký hiệu: QCVN 16:2022/BCT",
+      "match_text": "Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về an toàn chai LPG composite. Ký hiệu: QCVN 16:2022/BCT",
+      "expected": {
+        "article": "1",
+        "clause": null,
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Text under the issuing circular ?i?u 1, before signature and attached QCVN.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 20,
+          "text": "Điều 1. Ban hành Quy chuẩn kỹ thuật quốc gia"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-157162-s2",
+      "document_id": "vbpl:157162",
+      "sample_role": "quote_or_deeper_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/157162",
+      "source_html_sha256": "081b46ab6653878e2d84a941227c91587317aef2167fc2993bb972f4b21bd05e",
+      "source_html_relative_path": "artifacts/081b46ab6653878e2d84a941227c91587317aef2167fc2993bb972f4b21bd05e.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 25,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "Chánh Văn phòng Bộ, Cục trưởng Cục Kỹ thuật an toàn và Môi trường công nghiệp, Vụ trưởng Vụ Khoa học và Công nghệ, Giám đốc Sở Công Thương các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.",
+      "match_text": "Chánh Văn phòng Bộ, Cục trưởng Cục Kỹ thuật an toàn và Môi trường công nghiệp, Vụ trưởng Vụ Khoa học và Công nghệ, Giám đốc Sở Công Thương các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.",
+      "expected": {
+        "article": "3",
+        "clause": null,
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Late issuing-circular provision under ?i?u 3, before signature; no clause number.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 24,
+          "text": "Điều 3. Tổ chức thực hiện"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-157162-s3",
+      "document_id": "vbpl:157162",
+      "sample_role": "numeric_table_or_late_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/157162",
+      "source_html_sha256": "081b46ab6653878e2d84a941227c91587317aef2167fc2993bb972f4b21bd05e",
+      "source_html_relative_path": "artifacts/081b46ab6653878e2d84a941227c91587317aef2167fc2993bb972f4b21bd05e.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "table_row",
+        "table_index_zero_based": 3,
+        "row_index_zero_based": 4
+      },
+      "source_text": "Lần 2 N đến 2N với 2N không quá 12 000 Đạt Đạt Không đạt",
+      "match_text": "Lần 2 N đến 2N với 2N không quá 12 000 Đạt Đạt Không đạt",
+      "expected": {
+        "article": null,
+        "clause": null,
+        "point": null,
+        "scope_kind": "table",
+        "quoted_path": {},
+        "target_ref": null,
+        "source_cells": [
+          "Lần 2",
+          "N đến 2N với 2N không quá 12 000",
+          "Đạt",
+          "Đạt",
+          "Không đạt"
+        ]
+      },
+      "evaluated_fields": [
+        "source_cells"
+      ],
+      "support_status": "partially_supported",
+      "rationale": "Numeric criteria row in attached QCVN B?ng 2. No ?i?u parent in this technical regulation; host hierarchy mapping unsupported. Preserve literal cycle threshold and row cells.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 28,
+          "text": "QCVN 16:2022/BCT"
+        },
+        {
+          "nonempty_p_or_tr_index": 29,
+          "text": "QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ AN TOÀN CHAI LPG COMPOSITE"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-121486-s1",
+      "document_id": "vbpl:121486",
+      "sample_role": "body_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/121486",
+      "source_html_sha256": "e40722006a6c99a3a5d2260be1902657f5f216805084f116362ceaa1811fb853",
+      "source_html_relative_path": "artifacts/e40722006a6c99a3a5d2260be1902657f5f216805084f116362ceaa1811fb853.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 12,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "2. Bổ sung các Điều 4a, 4b, 4c sau Điều 4 như sau:",
+      "match_text": "2. Bổ sung các Điều 4a, 4b, 4c sau Điều 4 như sau:",
+      "expected": {
+        "article": "1",
+        "clause": "2",
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Outer clause 2 of amending ?i?u 1 explicitly introduces inserted articles 4a, 4b, 4c.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 10,
+          "text": "Điều 1. Sửa đổi, bổ sung một số điều của Thông tư số 18/2013/TT-BTP ngày 20 tháng 11 năm 2013 của Bộ trưởng Bộ Tư pháp hướng dẫn cách tính thời gian thực hiện và thủ tục thanh toán chi phí thực hiện vụ việc trợ giúp pháp lý"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-121486-s2",
+      "document_id": "vbpl:121486",
+      "sample_role": "quote_or_deeper_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/121486",
+      "source_html_sha256": "e40722006a6c99a3a5d2260be1902657f5f216805084f116362ceaa1811fb853",
+      "source_html_relative_path": "artifacts/e40722006a6c99a3a5d2260be1902657f5f216805084f116362ceaa1811fb853.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 16,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "Điều 4b. Khoán chi theo vụ việc",
+      "match_text": "Điều 4b. Khoán chi theo vụ việc",
+      "expected": {
+        "article": "1",
+        "clause": "2",
+        "point": null,
+        "scope_kind": "quote",
+        "quoted_path": {
+          "article": "4b"
+        },
+        "target_ref": "UNRESOLVED"
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path",
+        "target_ref"
+      ],
+      "support_status": "supported",
+      "rationale": "Local ?i?u 4b is inside the quotation introduced by outer clause 2. It is not a host article. The quoted target remains unresolved.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 10,
+          "text": "Điều 1. Sửa đổi, bổ sung một số điều của Thông tư số 18/2013/TT-BTP ngày 20 tháng 11 năm 2013 của Bộ trưởng Bộ Tư pháp hướng dẫn cách tính thời gian thực hiện và thủ tục thanh toán chi phí thực hiện vụ việc trợ giúp pháp lý"
+        },
+        {
+          "nonempty_p_or_tr_index": 12,
+          "text": "2. Bổ sung các Điều 4a, 4b, 4c sau Điều 4 như sau:"
+        },
+        {
+          "nonempty_p_or_tr_index": 13,
+          "text": "\"Điều 4a. Chế độ bồi dưỡng theo buổi làm việc 1. Chế độ bồi dưỡng theo buổi làm việc (1/2 ngày làm việc) được áp dụng đối với các vụ việc trợ giúp pháp lý đại diện ngoài tố tụng và các vụ việc tham gia tố tụng do người thực hiện trợ giúp pháp lý lựa chọn để làm căn cứ chi trả chế độ bồi dưỡng thực hiện vụ việc. 2. Buổi làm việc làm căn cứ chi trả tiền bồi dưỡng thực hiện vụ việc cho người thực hiện trợ giúp pháp lý được xác định như sau: a) Buổi làm việc của người thực hiện trợ giúp pháp lý được tính trên cơ sở 04 giờ làm việc; b) Trường hợp, người thực hiện trợ giúp pháp lý làm việc trong nhiều buổi nhưng mỗi buổi thực hiện không đủ 04 giờ, thì số buổi làm việc được tính trên tổng số giờ làm việc thực tế (cộng dồn) của người thực hiện trợ giúp pháp lý. Số giờ làm việc lẻ còn lại (nếu có) được tính như sau:"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-121486-s3",
+      "document_id": "vbpl:121486",
+      "sample_role": "numeric_table_or_late_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/121486",
+      "source_html_sha256": "e40722006a6c99a3a5d2260be1902657f5f216805084f116362ceaa1811fb853",
+      "source_html_relative_path": "artifacts/e40722006a6c99a3a5d2260be1902657f5f216805084f116362ceaa1811fb853.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 32,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "Thông tư này có hiệu lực kể từ ngày 01 tháng 7 năm 2017./.",
+      "match_text": "Thông tư này có hiệu lực kể từ ngày 01 tháng 7 năm 2017./.",
+      "expected": {
+        "article": "3",
+        "clause": null,
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "After closing quoted material, explicit outer ?i?u 3 contains commencement text.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 28,
+          "text": "Ví dụ 5: B bị truy tố 02 (hai) tội danh đều có cùng khung hình phạt thuộc tội rất nghiêm trọng và người thực hiện trợ giúp pháp lý tham gia từ giai đoạn điều tra, căn cứ để chi trả tiền bồi dưỡng là các công việc thực tế của người thực hiện nhưng không vượt quá: 130% x 19 buổi = 24,7 buổi.\""
+        },
+        {
+          "nonempty_p_or_tr_index": 29,
+          "text": "Điều 2. Điều khoản chuyển tiếp"
+        },
+        {
+          "nonempty_p_or_tr_index": 31,
+          "text": "Điều 3. Điều khoản thi hành"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-184065-s1",
+      "document_id": "vbpl:184065",
+      "sample_role": "body_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/184065",
+      "source_html_sha256": "6290ee120570a1a3d3f5a304d26bce025f55c2a97f6575caf1b20ba21ec5b033",
+      "source_html_relative_path": "artifacts/6290ee120570a1a3d3f5a304d26bce025f55c2a97f6575caf1b20ba21ec5b033.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 16,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "1. Sửa đổi, bổ sung khoản 1 như sau:",
+      "match_text": "1. Sửa đổi, bổ sung khoản 1 như sau:",
+      "expected": {
+        "article": "1",
+        "clause": "1",
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Outer clause 1 of amending ?i?u 1; the article heading separately references target ?i?u 2.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 15,
+          "text": "Điều 1. Sửa đổi, bổ sung một số khoản của Điều 2"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-184065-s2",
+      "document_id": "vbpl:184065",
+      "sample_role": "quote_or_deeper_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/184065",
+      "source_html_sha256": "6290ee120570a1a3d3f5a304d26bce025f55c2a97f6575caf1b20ba21ec5b033",
+      "source_html_relative_path": "artifacts/6290ee120570a1a3d3f5a304d26bce025f55c2a97f6575caf1b20ba21ec5b033.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 18,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "a) Đơn vị sự nghiệp công lập thuộc bộ (bao gồm: Đơn vị sự nghiệp công lập thuộc cơ cấu tổ chức của bộ, đơn vị sự nghiệp công lập trực thuộc bộ và đơn vị sự nghiệp công lập ở nước ngoài);",
+      "match_text": "a) Đơn vị sự nghiệp công lập thuộc bộ (bao gồm: Đơn vị sự nghiệp công lập thuộc cơ cấu tổ chức của bộ, đơn vị sự nghiệp công lập trực thuộc bộ và đơn vị sự nghiệp công lập ở nước ngoài);",
+      "expected": {
+        "article": "1",
+        "clause": "1",
+        "point": null,
+        "scope_kind": "quote",
+        "quoted_path": {
+          "article": "2",
+          "clause": "1",
+          "point": "a"
+        },
+        "target_ref": "UNRESOLVED"
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path",
+        "target_ref"
+      ],
+      "support_status": "supported",
+      "rationale": "Quoted a) belongs to local clause 1 of target ?i?u 2, explicitly supplied by heading and opening quotation. Host remains outer ?i?u 1 clause 1; target identity unverified.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 15,
+          "text": "Điều 1. Sửa đổi, bổ sung một số khoản của Điều 2"
+        },
+        {
+          "nonempty_p_or_tr_index": 16,
+          "text": "1. Sửa đổi, bổ sung khoản 1 như sau:"
+        },
+        {
+          "nonempty_p_or_tr_index": 17,
+          "text": "“1. Đơn vị sự nghiệp công lập (trừ đơn vị sự nghiệp công lập thuộc Bộ Công an và Bộ Quốc phòng) thuộc phạm vi quản lý của bộ, cơ quan ngang bộ (sau đây gọi chung là bộ), gồm:"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-184065-s3",
+      "document_id": "vbpl:184065",
+      "sample_role": "numeric_table_or_late_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/184065",
+      "source_html_sha256": "6290ee120570a1a3d3f5a304d26bce025f55c2a97f6575caf1b20ba21ec5b033",
+      "source_html_relative_path": "artifacts/6290ee120570a1a3d3f5a304d26bce025f55c2a97f6575caf1b20ba21ec5b033.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 113,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 11 năm 2025.",
+      "match_text": "1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 11 năm 2025.",
+      "expected": {
+        "article": "15",
+        "clause": "1",
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Late outer ?i?u 15 clause 1 contains commencement; amendment quotations above do not absorb it.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 112,
+          "text": "Điều 15. Điều khoản thi hành"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-139892-s1",
+      "document_id": "vbpl:139892",
+      "sample_role": "body_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/139892",
+      "source_html_sha256": "99ce5d4d6f224ce2122a6f5d1f1d7d1d9ad2284654b5e43cafa965fb57cd9b83",
+      "source_html_relative_path": "artifacts/99ce5d4d6f224ce2122a6f5d1f1d7d1d9ad2284654b5e43cafa965fb57cd9b83.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 10,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "1. Lực lượng dự bị động viên bao gồm quân nhân dự bị và phương tiện kỹ thuật dự bị được đăng ký, quản lý và sắp xếp vào đơn vị dự bị động viên để sẵn sàng bổ sung cho lực lượng thường trực của Quân đội nhân dân.",
+      "match_text": "1. Lực lượng dự bị động viên bao gồm quân nhân dự bị và phương tiện kỹ thuật dự bị được đăng ký, quản lý và sắp xếp vào đơn vị dự bị động viên để sẵn sàng bổ sung cho lực lượng thường trực của Quân đội nhân dân.",
+      "expected": {
+        "article": "2",
+        "clause": "1",
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Explicit clause 1 follows ?i?u 2 definitions.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 8,
+          "text": "Điều 2. Giải thích từ ngữ"
+        },
+        {
+          "nonempty_p_or_tr_index": 9,
+          "text": "Trong Luật này, các từ ngữ dưới đây được hiểu như sau:"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-139892-s2",
+      "document_id": "vbpl:139892",
+      "sample_role": "quote_or_deeper_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/139892",
+      "source_html_sha256": "99ce5d4d6f224ce2122a6f5d1f1d7d1d9ad2284654b5e43cafa965fb57cd9b83",
+      "source_html_relative_path": "artifacts/99ce5d4d6f224ce2122a6f5d1f1d7d1d9ad2284654b5e43cafa965fb57cd9b83.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 27,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "a) Kiểm tra sức khỏe;",
+      "match_text": "a) Kiểm tra sức khỏe;",
+      "expected": {
+        "article": "4",
+        "clause": "1",
+        "point": "a",
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Explicit a) under ?i?u 4 clause 1.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 25,
+          "text": "Điều 4. Trách nhiệm của quân nhân dự bị được xếp trong đơn vị dự bị động viên"
+        },
+        {
+          "nonempty_p_or_tr_index": 26,
+          "text": "1. Quân nhân dự bị được xếp trong đơn vị dự bị động viên có trách nhiệm sau đây:"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-139892-s3",
+      "document_id": "vbpl:139892",
+      "sample_role": "numeric_table_or_late_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/139892",
+      "source_html_sha256": "99ce5d4d6f224ce2122a6f5d1f1d7d1d9ad2284654b5e43cafa965fb57cd9b83",
+      "source_html_relative_path": "artifacts/99ce5d4d6f224ce2122a6f5d1f1d7d1d9ad2284654b5e43cafa965fb57cd9b83.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 294,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2020.",
+      "match_text": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2020.",
+      "expected": {
+        "article": "41",
+        "clause": "1",
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Late ?i?u 41 clause 1 contains commencement.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 291,
+          "text": "Chương V"
+        },
+        {
+          "nonempty_p_or_tr_index": 292,
+          "text": "ĐIỀU KHOẢN THI HÀNH"
+        },
+        {
+          "nonempty_p_or_tr_index": 293,
+          "text": "Điều 41. Hiệu lực thi hành"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-25164-s1",
+      "document_id": "vbpl:25164",
+      "sample_role": "body_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/25164",
+      "source_html_sha256": "29c2ff22b9d7858f457149db8158504b2fd7b951803e97f57ab7f4343e85a4f8",
+      "source_html_relative_path": "artifacts/29c2ff22b9d7858f457149db8158504b2fd7b951803e97f57ab7f4343e85a4f8.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 10,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "Người cao tuổi được quy định trong Luật này là công dân Việt Nam từ đủ 60 tuổi trở lên.",
+      "match_text": "Người cao tuổi được quy định trong Luật này là công dân Việt Nam từ đủ 60 tuổi trở lên.",
+      "expected": {
+        "article": "2",
+        "clause": null,
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Unnumbered content under ?i?u 2; age 60 is content, not a clause number.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 9,
+          "text": "Điều 2. Người cao tuổi"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-25164-s2",
+      "document_id": "vbpl:25164",
+      "sample_role": "quote_or_deeper_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/25164",
+      "source_html_sha256": "29c2ff22b9d7858f457149db8158504b2fd7b951803e97f57ab7f4343e85a4f8",
+      "source_html_relative_path": "artifacts/29c2ff22b9d7858f457149db8158504b2fd7b951803e97f57ab7f4343e85a4f8.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 13,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "a) Được bảo đảm các nhu cầu cơ bản về ăn, mặc, ở, đi lại, chăm sóc sức khoẻ;",
+      "match_text": "a) Được bảo đảm các nhu cầu cơ bản về ăn, mặc, ở, đi lại, chăm sóc sức khoẻ;",
+      "expected": {
+        "article": "3",
+        "clause": "1",
+        "point": "a",
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Explicit a) under ?i?u 3 clause 1.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 11,
+          "text": "Điều 3. Quyền và nghĩa vụ của người cao tuổi"
+        },
+        {
+          "nonempty_p_or_tr_index": 12,
+          "text": "1. Người cao tuổi có các quyền sau đây:"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-25164-s3",
+      "document_id": "vbpl:25164",
+      "sample_role": "numeric_table_or_late_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/25164",
+      "source_html_sha256": "29c2ff22b9d7858f457149db8158504b2fd7b951803e97f57ab7f4343e85a4f8",
+      "source_html_relative_path": "artifacts/29c2ff22b9d7858f457149db8158504b2fd7b951803e97f57ab7f4343e85a4f8.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 212,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2010.",
+      "match_text": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2010.",
+      "expected": {
+        "article": "30",
+        "clause": "1",
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Late ?i?u 30 clause 1 contains commencement.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 210,
+          "text": "CHƯƠNG VI ĐIỀU KHOẢN THI HÀNH"
+        },
+        {
+          "nonempty_p_or_tr_index": 211,
+          "text": "Điều 30. Hiệu lực thi hành"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-19414-s1",
+      "document_id": "vbpl:19414",
+      "sample_role": "body_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/19414",
+      "source_html_sha256": "f47c0dc1323b59cc86be5327ac750af89a64b5dd419c1f52ad468320b75505ac",
+      "source_html_relative_path": "artifacts/f47c0dc1323b59cc86be5327ac750af89a64b5dd419c1f52ad468320b75505ac.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 6,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "Luật này quy định về hoạtđộng xây dựng; quyền và nghĩa vụ của tổchức, cá nhân đầu tư xây dựng công trình và hoạtđộng xây dựng.",
+      "match_text": "Luật này quy định về hoạtđộng xây dựng; quyền và nghĩa vụ của tổchức, cá nhân đầu tư xây dựng công trình và hoạtđộng xây dựng.",
+      "expected": {
+        "article": "1",
+        "clause": null,
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Unnumbered operative text under ?i?u 1; preserve source spacing defects verbatim.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 5,
+          "text": "Điều 1. Phạm vi điều chỉnh"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-19414-s2",
+      "document_id": "vbpl:19414",
+      "sample_role": "quote_or_deeper_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/19414",
+      "source_html_sha256": "f47c0dc1323b59cc86be5327ac750af89a64b5dd419c1f52ad468320b75505ac",
+      "source_html_relative_path": "artifacts/f47c0dc1323b59cc86be5327ac750af89a64b5dd419c1f52ad468320b75505ac.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 11,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "1. Hoạt động xây dựng bao gồmlập quy hoạch xây dựng, lập dự án đầutư xây dựng công trình, khảo sát xây dựng, thiết kếxây dựng công trình, thi công xây dựng công trình, giám sát thicông xây dựng công trình, quản lý dự án đầutư xây dựng công trình, lựa chọn nhà thầu trong hoạtđộng xây dựng và các hoạt động khác có liênquan đến xây dựng công trình.",
+      "match_text": "1. Hoạt động xây dựng bao gồmlập quy hoạch xây dựng, lập dự án đầutư xây dựng công trình, khảo sát xây dựng, thiết kếxây dựng công trình, thi công xây dựng công trình, giám sát thicông xây dựng công trình, quản lý dự án đầutư xây dựng công trình, lựa chọn nhà thầu trong hoạtđộng xây dựng và các hoạt động khác có liênquan đến xây dựng công trình.",
+      "expected": {
+        "article": "3",
+        "clause": "1",
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Definition clause 1 under ?i?u 3, with no lower point label.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 9,
+          "text": "Điều 3. Giải thích từ ngữ"
+        },
+        {
+          "nonempty_p_or_tr_index": 10,
+          "text": "Trong Luật này, các từ ngữ dướiđây được hiểu như sau:"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-19414-s3",
+      "document_id": "vbpl:19414",
+      "sample_role": "numeric_table_or_late_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/19414",
+      "source_html_sha256": "f47c0dc1323b59cc86be5327ac750af89a64b5dd419c1f52ad468320b75505ac",
+      "source_html_relative_path": "artifacts/f47c0dc1323b59cc86be5327ac750af89a64b5dd419c1f52ad468320b75505ac.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 938,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "a) Chủ công trình được cơ quannhà nước có thẩm quyền xem xét, cấp giấyphép xây dựng tạm có thời hạn phù hợp vớithời gian thực hiện quy hoạch khi có nhu cầu cảitạo, nâng cấp, sửa chữa;",
+      "match_text": "a) Chủ công trình được cơ quannhà nước có thẩm quyền xem xét, cấp giấyphép xây dựng tạm có thời hạn phù hợp vớithời gian thực hiện quy hoạch khi có nhu cầu cảitạo, nâng cấp, sửa chữa;",
+      "expected": {
+        "article": "121",
+        "clause": "2",
+        "point": "a",
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Late a) follows ?i?u 121 clause 2; not a continuation of clause 1.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 934,
+          "text": "Điều 121. Xử lý các công trình xây dựng trướckhi Luật xây dựng có hiệu lực không phù hợp cácquy định của Luật này"
+        },
+        {
+          "nonempty_p_or_tr_index": 935,
+          "text": "Công trình xây dựngtrước khi Luật xây dựng có hiệu lực khôngphù hợp các quy định của Luật này đượcxử lý như sau:"
+        },
+        {
+          "nonempty_p_or_tr_index": 937,
+          "text": "2. Công trình xây dựng đang tồn tạinhưng không phù hợp với quy hoạch thì đượcxử lý như sau:"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-25898-s1",
+      "document_id": "vbpl:25898",
+      "sample_role": "body_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/25898",
+      "source_html_sha256": "5fed0046a42acc26fa141489baf76907d4b8b9e3ee8f2b7bf039de72a60eedaf",
+      "source_html_relative_path": "artifacts/5fed0046a42acc26fa141489baf76907d4b8b9e3ee8f2b7bf039de72a60eedaf.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 14,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "1. Hệ đơn vị SI là hệ đơn vị đo lường quốc tế (tiếng Pháp là Système International d’Unités; tiếng Anh là The International System of Units).",
+      "match_text": "1. Hệ đơn vị SI là hệ đơn vị đo lường quốc tế (tiếng Pháp là Système International d’Unités; tiếng Anh là The International System of Units).",
+      "expected": {
+        "article": "2",
+        "clause": "1",
+        "point": null,
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Explicit definition clause 1 under ?i?u 2.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 12,
+          "text": "Điều 2. Giải thích từ ngữ"
+        },
+        {
+          "nonempty_p_or_tr_index": 13,
+          "text": "Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-25898-s2",
+      "document_id": "vbpl:25898",
+      "sample_role": "quote_or_deeper_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/25898",
+      "source_html_sha256": "5fed0046a42acc26fa141489baf76907d4b8b9e3ee8f2b7bf039de72a60eedaf",
+      "source_html_relative_path": "artifacts/5fed0046a42acc26fa141489baf76907d4b8b9e3ee8f2b7bf039de72a60eedaf.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "nonempty_p_or_tr",
+        "index_zero_based": 19,
+        "filter": "BeautifulSoup(html, 'lxml').find_all(['p','tr']) filtered by get_text(' ', strip=True) != ''"
+      },
+      "source_text": "a) Trong văn bản do cơ quan nhà nước ban hành, trừ trường hợp áp dụng Điều ước quốc tế quy định tại Điều 5 Nghị định này;",
+      "match_text": "a) Trong văn bản do cơ quan nhà nước ban hành, trừ trường hợp áp dụng Điều ước quốc tế quy định tại Điều 5 Nghị định này;",
+      "expected": {
+        "article": "3",
+        "clause": "1",
+        "point": "a",
+        "scope_kind": "body",
+        "quoted_path": {},
+        "target_ref": null
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path"
+      ],
+      "support_status": "supported",
+      "rationale": "Explicit a) follows ?i?u 3 clause 1.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 17,
+          "text": "Điều 3. Nguyên tắc sử dụng đơn vị đo lường"
+        },
+        {
+          "nonempty_p_or_tr_index": 18,
+          "text": "1. Đơn vị đo lường chính thức bắt buộc sử dụng trong các trường hợp sau:"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    },
+    {
+      "sample_id": "vbpl-25898-s3",
+      "document_id": "vbpl:25898",
+      "sample_role": "numeric_table_or_late_provision",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/25898",
+      "source_html_sha256": "5fed0046a42acc26fa141489baf76907d4b8b9e3ee8f2b7bf039de72a60eedaf",
+      "source_html_relative_path": "artifacts/5fed0046a42acc26fa141489baf76907d4b8b9e3ee8f2b7bf039de72a60eedaf.html",
+      "source_dataset_version": "vbpl-gateway-source-verify-20261106",
+      "selector": {
+        "kind": "table_row",
+        "table_index_zero_based": 4,
+        "row_index_zero_based": 2
+      },
+      "source_text": "1 diện tích hécta ha 1 ha 10 000 m 2 Chỉ dùng trong đo diện tích ruộng đất.",
+      "match_text": "1 diện tích hécta ha 1 ha 10 000 m 2 Chỉ dùng trong đo diện tích ruộng đất.",
+      "expected": {
+        "article": "8",
+        "clause": "2",
+        "point": null,
+        "scope_kind": "table",
+        "quoted_path": {},
+        "target_ref": null,
+        "source_cells": [
+          "1",
+          "diện tích",
+          "hécta",
+          "ha",
+          "1 ha",
+          "10 000 m 2",
+          "Chỉ dùng trong đo diện tích ruộng đất."
+        ]
+      },
+      "evaluated_fields": [
+        "article",
+        "clause",
+        "point",
+        "scope_kind",
+        "quoted_path",
+        "source_cells"
+      ],
+      "support_status": "supported",
+      "rationale": "B?ng 5 explicitly belongs to ?i?u 8 clause 2; row number 1 is not a legal clause. Preserve the hectare conversion 10 000 m? as source cell text.",
+      "context": [
+        {
+          "nonempty_p_or_tr_index": 621,
+          "text": "Điều 8. Các đơn vị đo lường chính thức ngoài hệ đơn vị SI"
+        },
+        {
+          "nonempty_p_or_tr_index": 622,
+          "text": "Các đơn vị đo lường chính thức ngoài hệ đơn vị SI bao gồm:"
+        },
+        {
+          "nonempty_p_or_tr_index": 776,
+          "text": "2. Các đơn vị đo lường chuyên ngành đặc biệt quy định tại Bảng 5."
+        },
+        {
+          "nonempty_p_or_tr_index": 777,
+          "text": "Bảng 5"
+        }
+      ],
+      "agent_source_audited": true,
+      "human_reviewed": false
+    }
+  ]
+}

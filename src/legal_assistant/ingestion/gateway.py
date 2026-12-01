@@ -45,6 +45,7 @@ class VBPLGatewaySyncService:
         checkpoint_writer: Callable[[DatasetManifest], None] | None = None,
         state: GatewaySyncState | None = None,
         status_scope: str = "selected",
+        full_catalog: bool = False,
         progress_reporter: Callable[[GatewayProgress], None] | None = None,
     ) -> None:
         if status_scope not in {"selected", "all"}:
@@ -58,7 +59,9 @@ class VBPLGatewaySyncService:
         self.checkpoint_writer = checkpoint_writer
         self.state = state
         self.status_scope = status_scope
+        self.full_catalog = full_catalog
         self.progress_reporter = progress_reporter
+        self._failed_this_run: set[str] = set()
         _origin(self.api_base_url)
 
     @property
@@ -75,6 +78,7 @@ class VBPLGatewaySyncService:
         page_size: int = 10,
         max_pages: int | None = 100,
         max_discovery_passes: int = 1,
+        list_only: bool = False,
     ) -> None:
         if page_size <= 0:
             raise ValueError("page_size must be positive")
@@ -82,20 +86,25 @@ class VBPLGatewaySyncService:
             raise ValueError("max_pages must be positive or None")
         if max_discovery_passes <= 0:
             raise ValueError("max_discovery_passes must be positive")
+        if list_only and (self.state is None or self.status_scope != "all"):
+            raise ValueError("list-only discovery requires full-scope gateway state")
 
-        self._retry_pending(manifest)
+        manifest.checkpoint.stopped_reason = None
+        self._failed_this_run.clear()
+        if not list_only:
+            self._retry_pending(manifest)
         self._write_checkpoint(manifest)
         for pass_number in range(1, max_discovery_passes + 1):
-            completed_full_pass, total, totals_stable = self._run_discovery_pass(
+            completed_full_pass, total, totals_stable, pass_seen_count = self._run_discovery_pass(
                 manifest,
                 pass_number=pass_number,
                 page_size=page_size,
                 max_pages=max_pages,
                 max_discovery_passes=max_discovery_passes,
+                list_only=list_only,
             )
             if not completed_full_pass:
                 return
-            seen_count = self._seen_count(manifest)
             if totals_stable and total == manifest.checkpoint.observed_total:
                 manifest.checkpoint.stable_total_passes += 1
             else:
@@ -104,7 +113,7 @@ class VBPLGatewaySyncService:
             manifest.discovery_complete = (
                 totals_stable
                 and total is not None
-                and seen_count == total
+                and pass_seen_count == total
                 and manifest.checkpoint.stable_total_passes >= required_stable_passes
             )
             manifest.discovery_incomplete = False
@@ -122,6 +131,21 @@ class VBPLGatewaySyncService:
         manifest.discovery_incomplete = True
         self._write_checkpoint(manifest)
 
+    def refresh(self, manifest: DatasetManifest, seeds: list[SeedRecord]) -> None:
+        if self.state is None or self.status_scope != "all":
+            raise ValueError("refresh requires full-scope gateway state")
+        self._failed_this_run.clear()
+        for seed in seeds:
+            prefix = f"{self.source_identifier}:"
+            if not seed.source_id.startswith(prefix) or seed.api_detail_url != self.detail_url(seed.source_id[len(prefix):]):
+                raise ValueError(f"invalid gateway refresh seed: {seed.source_id}")
+            self._process_items(manifest, [{
+                "id": seed.source_id[len(prefix):],
+                "effStatus": {"name": seed.source_status_label} if seed.source_status_label else None,
+                "document_url": seed.canonical_url,
+            }], seed.discovered_at)
+            self._write_checkpoint(manifest)
+
     def _run_discovery_pass(
         self,
         manifest: DatasetManifest,
@@ -130,11 +154,13 @@ class VBPLGatewaySyncService:
         page_size: int,
         max_pages: int | None,
         max_discovery_passes: int,
-    ) -> tuple[bool, int | None, bool]:
+        list_only: bool,
+    ) -> tuple[bool, int | None, bool, int]:
         page_number = 1
         pages_processed = 0
         pass_total: int | None = None
         totals_stable = True
+        pass_seen: set[str] = set()
         while max_pages is None or pages_processed < max_pages:
             response = self._request(
                 "POST",
@@ -143,8 +169,8 @@ class VBPLGatewaySyncService:
                     "pageSize": page_size,
                     "pageNumber": page_number,
                     "sortDirection": "desc",
-                    "sortBy": "viewCount",
-                    "sortByViewCount": True,
+                    "sortBy": "issueDate" if self.full_catalog else "viewCount",
+                    "sortByViewCount": not self.full_catalog,
                 },
             )
             fetched_at = datetime.now(UTC)
@@ -164,6 +190,7 @@ class VBPLGatewaySyncService:
             total = payload.get("total")
             if not isinstance(items, list) or not isinstance(total, int):
                 raise ValueError("gateway list response requires data.total and data.items")
+            pass_seen.update(f"{self.source_identifier}:{item['id']}" for item in items if isinstance(item, dict) and item.get("id") is not None)
             if pass_total is None:
                 pass_total = total
             elif pass_total != total:
@@ -171,18 +198,32 @@ class VBPLGatewaySyncService:
                 manifest.retrieval_errors.append(f"pass {pass_number} total changed: {pass_total}->{total}")
                 pass_total = total
             self._record_observed_total(manifest, total)
-            self._process_items(manifest, items, fetched_at)
+            if list_only:
+                assert self.state is not None
+                new_items = []
+                seen_on_page = set()
+                for item in items:
+                    if not isinstance(item, dict) or item.get("id") is None:
+                        continue
+                    source_id = f"{self.source_identifier}:{item['id']}"
+                    if source_id not in seen_on_page and not self.state.has_seen(source_id):
+                        seen_on_page.add(source_id)
+                        new_items.append((source_id, item))
+                self.state.mark_seen_many([source_id for source_id, _ in new_items])
+                for _, item in new_items:
+                    _increment(manifest.status_counts, _status_name(item.get("effStatus")) or "unknown")
+            else:
+                self._process_items(manifest, items, fetched_at)
             manifest.checkpoint.last_completed_page = page_number
             pages_processed += 1
             self._write_checkpoint(manifest)
-            self._report_progress(manifest, pass_number, max_discovery_passes, manifest.checkpoint.last_completed_page, ceil(total / page_size) if total else 0)
 
             total_pages = ceil(total / page_size)
             self._report_progress(manifest, pass_number, max_discovery_passes, page_number, total_pages)
             if page_number >= total_pages or not items:
-                return True, pass_total, totals_stable
+                return True, pass_total, totals_stable, len(pass_seen)
             page_number += 1
-        return False, pass_total, totals_stable
+        return False, pass_total, totals_stable, len(pass_seen)
 
     def _report_progress(self, manifest: DatasetManifest, pass_number: int, max_discovery_passes: int, page_number: int, total_pages: int) -> None:
         if self.progress_reporter is None:
@@ -213,6 +254,8 @@ class VBPLGatewaySyncService:
             if self.state is not None and self.state.is_completed(source_id):
                 continue
             if self.state is None and source_id in completed:
+                continue
+            if source_id in self._failed_this_run:
                 continue
             if not already_seen:
                 if self.state is not None:
@@ -247,9 +290,11 @@ class VBPLGatewaySyncService:
                 record = self._fetch_detail(seed)
                 self._store_record(manifest, record)
                 completed.add(source_id)
+                pending.pop(source_id, None)
             except (SourceAccessBlocked, SourceScopeViolation):
                 raise
             except Exception as error:
+                self._failed_this_run.add(source_id)
                 manifest.checkpoint.failed_source_ids.append(source_id)
                 manifest.retrieval_errors.append(f"{source_id}:{type(error).__name__}:{error}")
                 pending[source_id] = seed
@@ -272,6 +317,7 @@ class VBPLGatewaySyncService:
             except (SourceAccessBlocked, SourceScopeViolation):
                 raise
             except Exception as error:
+                self._failed_this_run.add(seed.source_id)
                 manifest.retrieval_errors.append(f"{seed.source_id}:retry:{type(error).__name__}:{error}")
                 remaining.append(seed)
         manifest.pending_seeds = remaining
@@ -296,6 +342,7 @@ class VBPLGatewaySyncService:
             manifest.checkpoint.seen_count = seen
             manifest.checkpoint.completed_count = completed
             manifest.checkpoint.pending_count = pending
+            manifest.record_count = completed
         if self.checkpoint_writer is not None:
             self.checkpoint_writer(manifest)
 

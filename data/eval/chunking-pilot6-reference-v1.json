@@ -1,0 +1,3855 @@
+{
+  "schema_version": "source-reference-v1",
+  "annotation_origin": "agent_source_audited",
+  "human_reviewed": false,
+  "baseline_manifest_sha256": "4d6ac44822628b9c9016f8751e944091c804a07257923c9a64393abe4163905b",
+  "split": "development",
+  "documents": [
+    {
+      "document_id": "vbpl:27903",
+      "source_hash": "bc211a1e91d28d666f41ecb9fb07a0bf1031c1593b6b6b7ce4f7d7518a01f58c",
+      "source_text_sha256": "2cdc325a3b2688ec7ec0e4bdc7aa3fdb4b930a7acd8c3223b311b8273ae6741c",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/27903",
+      "raw_html_path": "data/raw/vbpl-gateway-source-verify-20261106/artifacts/bc211a1e91d28d666f41ecb9fb07a0bf1031c1593b6b6b7ce4f7d7518a01f58c.html",
+      "units": [
+        {
+          "start": 0,
+          "end": 35,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 45,
+          "end": 79,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 80,
+          "end": 107,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 108,
+          "end": 124,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 125,
+          "end": 147,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 148,
+          "end": 184,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 185,
+          "end": 193,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 194,
+          "end": 460,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 461,
+          "end": 498,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 499,
+          "end": 546,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 547,
+          "end": 720,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 721,
+          "end": 771,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 772,
+          "end": 1114,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 1115,
+          "end": 1578,
+          "kind": "article",
+          "label": "1",
+          "article": "1",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1579,
+          "end": 1641,
+          "kind": "article",
+          "label": "2",
+          "article": "2",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1642,
+          "end": 2029,
+          "kind": "article",
+          "label": "3",
+          "article": "3",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2030,
+          "end": 2168,
+          "kind": "text",
+          "label": null,
+          "article": "3",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2169,
+          "end": 2182,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 2183,
+          "end": 2193,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 2194,
+          "end": 2209,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        }
+      ],
+      "tables": [
+        {
+          "table_index": 0,
+          "source_start": 0,
+          "source_end": 184,
+          "kind": "layout",
+          "article": null,
+          "clause": null,
+          "point": null,
+          "facts": []
+        }
+      ]
+    },
+    {
+      "document_id": "vbpl:167013",
+      "source_hash": "8aba29b7618098af2eadc43badfc6ef8cb975af17d6300de4b46dd0f580a43c6",
+      "source_text_sha256": "9c49bfcf01d45e13040eb425b58a89248f290491ee788568830a04057dc7782c",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/167013",
+      "raw_html_path": "data/raw/vbpl-gateway-source-verify-20261106/artifacts/8aba29b7618098af2eadc43badfc6ef8cb975af17d6300de4b46dd0f580a43c6.html",
+      "units": [
+        {
+          "start": 0,
+          "end": 22,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 23,
+          "end": 57,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 58,
+          "end": 85,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 86,
+          "end": 106,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 107,
+          "end": 141,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 142,
+          "end": 150,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 151,
+          "end": 219,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 220,
+          "end": 276,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 277,
+          "end": 323,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 324,
+          "end": 475,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 476,
+          "end": 600,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 601,
+          "end": 650,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 651,
+          "end": 828,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 829,
+          "end": 985,
+          "kind": "article",
+          "label": "1",
+          "article": "1",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 986,
+          "end": 1011,
+          "kind": "article",
+          "label": "2",
+          "article": "2",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1012,
+          "end": 1080,
+          "kind": "clause",
+          "label": "1",
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1081,
+          "end": 1614,
+          "kind": "clause",
+          "label": "2",
+          "article": "2",
+          "clause": "2",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1615,
+          "end": 1921,
+          "kind": "article",
+          "label": "3",
+          "article": "3",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1922,
+          "end": 1935,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 1936,
+          "end": 1946,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 1947,
+          "end": 1954,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 1955,
+          "end": 1971,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        }
+      ],
+      "tables": []
+    },
+    {
+      "document_id": "vbpl:183982",
+      "source_hash": "9ed69fb069ac5f8ac9e39ca18ff1259b0926224d3f8080ac476d6d0f0623de4b",
+      "source_text_sha256": "7dabf4f443a0b36860aeb92d17a6ea6c2f48eb4724cc1448de7f74157b7ea480",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/183982",
+      "raw_html_path": "data/raw/vbpl-gateway-source-verify-20261106/artifacts/9ed69fb069ac5f8ac9e39ca18ff1259b0926224d3f8080ac476d6d0f0623de4b.html",
+      "units": [
+        {
+          "start": 0,
+          "end": 14,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 15,
+          "end": 22,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 23,
+          "end": 57,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 58,
+          "end": 85,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 86,
+          "end": 101,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 102,
+          "end": 120,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 121,
+          "end": 154,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 155,
+          "end": 163,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 164,
+          "end": 238,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 239,
+          "end": 413,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 414,
+          "end": 477,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 478,
+          "end": 879,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 880,
+          "end": 1033,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 1034,
+          "end": 1115,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 1116,
+          "end": 1234,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 1235,
+          "end": 1340,
+          "kind": "article",
+          "label": "1",
+          "article": "1",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1341,
+          "end": 1367,
+          "kind": "text",
+          "label": null,
+          "article": "1",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1368,
+          "end": 1393,
+          "kind": "article",
+          "label": "2",
+          "article": "2",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1394,
+          "end": 1459,
+          "kind": "text",
+          "label": null,
+          "article": "2",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1460,
+          "end": 1485,
+          "kind": "article",
+          "label": "3",
+          "article": "3",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1486,
+          "end": 1704,
+          "kind": "clause",
+          "label": "1",
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1705,
+          "end": 1868,
+          "kind": "clause",
+          "label": "2",
+          "article": "3",
+          "clause": "2",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1869,
+          "end": 2112,
+          "kind": "clause",
+          "label": "3",
+          "article": "3",
+          "clause": "3",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2113,
+          "end": 2126,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 2127,
+          "end": 2137,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 2138,
+          "end": 2158,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        }
+      ],
+      "tables": [
+        {
+          "table_index": 0,
+          "source_start": 0,
+          "source_end": 154,
+          "kind": "layout",
+          "article": null,
+          "clause": null,
+          "point": null,
+          "facts": []
+        },
+        {
+          "table_index": 1,
+          "source_start": 2113,
+          "source_end": 2158,
+          "kind": "layout",
+          "article": null,
+          "clause": null,
+          "point": null,
+          "facts": []
+        }
+      ]
+    },
+    {
+      "document_id": "vbpl:186138",
+      "source_hash": "1eb0b08274358c076424694a963a71abe668aa74762d99dc2e2972c993cee120",
+      "source_text_sha256": "d7470623009b314d4d4798e08251dd11e4935db404f6984db212c5a9f83b0926",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/186138",
+      "raw_html_path": "data/raw/vbpl-gateway-source-verify-20261106/artifacts/1eb0b08274358c076424694a963a71abe668aa74762d99dc2e2972c993cee120.html",
+      "units": [
+        {
+          "start": 0,
+          "end": 24,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 25,
+          "end": 37,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 38,
+          "end": 72,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 73,
+          "end": 100,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 101,
+          "end": 110,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 111,
+          "end": 131,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 132,
+          "end": 165,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 166,
+          "end": 174,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 175,
+          "end": 243,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 244,
+          "end": 259,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 260,
+          "end": 278,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 279,
+          "end": 453,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 454,
+          "end": 521,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 522,
+          "end": 571,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 572,
+          "end": 724,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 725,
+          "end": 1023,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 1024,
+          "end": 1184,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 1185,
+          "end": 1228,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 1229,
+          "end": 1365,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 1366,
+          "end": 1501,
+          "kind": "article",
+          "label": "1",
+          "article": "1",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1502,
+          "end": 1527,
+          "kind": "article",
+          "label": "2",
+          "article": "2",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1528,
+          "end": 1597,
+          "kind": "clause",
+          "label": "1",
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1598,
+          "end": 2016,
+          "kind": "clause",
+          "label": "2",
+          "article": "2",
+          "clause": "2",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2017,
+          "end": 2042,
+          "kind": "article",
+          "label": "3",
+          "article": "3",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2043,
+          "end": 2170,
+          "kind": "clause",
+          "label": "1",
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2171,
+          "end": 2433,
+          "kind": "clause",
+          "label": "2",
+          "article": "3",
+          "clause": "2",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2434,
+          "end": 2639,
+          "kind": "clause",
+          "label": "3",
+          "article": "3",
+          "clause": "3",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2640,
+          "end": 2649,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 2650,
+          "end": 2657,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 2658,
+          "end": 2674,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        }
+      ],
+      "tables": [
+        {
+          "table_index": 0,
+          "source_start": 0,
+          "source_end": 165,
+          "kind": "layout",
+          "article": null,
+          "clause": null,
+          "point": null,
+          "facts": []
+        },
+        {
+          "table_index": 1,
+          "source_start": 2640,
+          "source_end": 2674,
+          "kind": "layout",
+          "article": null,
+          "clause": null,
+          "point": null,
+          "facts": []
+        }
+      ]
+    },
+    {
+      "document_id": "vbpl:187098",
+      "source_hash": "f4858e579c43ed3ea9e1e5fc777336a57efeee9d730730d74cd940ff9ad1a094",
+      "source_text_sha256": "e53c4e8d31123683d15a790a206ebb5dcb063b1db9e74642e040ebe1b6d200c0",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/187098",
+      "raw_html_path": "data/raw/vbpl-gateway-source-verify-20261106/artifacts/f4858e579c43ed3ea9e1e5fc777336a57efeee9d730730d74cd940ff9ad1a094.html",
+      "units": [
+        {
+          "start": 0,
+          "end": 7,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 8,
+          "end": 15,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 16,
+          "end": 50,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 51,
+          "end": 78,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 79,
+          "end": 94,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 95,
+          "end": 113,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 114,
+          "end": 147,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 148,
+          "end": 156,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 157,
+          "end": 385,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 386,
+          "end": 432,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 433,
+          "end": 577,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 578,
+          "end": 666,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 667,
+          "end": 945,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 946,
+          "end": 1195,
+          "kind": "article",
+          "label": "1",
+          "article": "1",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1196,
+          "end": 1240,
+          "kind": "clause",
+          "label": "1",
+          "article": "1",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1241,
+          "end": 1440,
+          "kind": "text",
+          "label": null,
+          "article": "1",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "quote",
+          "quoted_path": {
+            "article": "1",
+            "clause": "12",
+            "point": null
+          }
+        },
+        {
+          "start": 1441,
+          "end": 1570,
+          "kind": "text",
+          "label": null,
+          "article": "1",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "quote",
+          "quoted_path": {
+            "article": "1",
+            "clause": "12",
+            "point": "a"
+          }
+        },
+        {
+          "start": 1571,
+          "end": 1727,
+          "kind": "text",
+          "label": null,
+          "article": "1",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "quote",
+          "quoted_path": {
+            "article": "1",
+            "clause": "12",
+            "point": "b"
+          }
+        },
+        {
+          "start": 1728,
+          "end": 1770,
+          "kind": "clause",
+          "label": "2",
+          "article": "1",
+          "clause": "2",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1771,
+          "end": 1908,
+          "kind": "text",
+          "label": null,
+          "article": "1",
+          "clause": "2",
+          "point": null,
+          "scope_kind": "quote",
+          "quoted_path": {
+            "article": "2a",
+            "clause": null,
+            "point": null
+          }
+        },
+        {
+          "start": 1909,
+          "end": 2201,
+          "kind": "text",
+          "label": null,
+          "article": "1",
+          "clause": "2",
+          "point": null,
+          "scope_kind": "quote",
+          "quoted_path": {
+            "article": "2a",
+            "clause": null,
+            "point": null
+          }
+        },
+        {
+          "start": 2202,
+          "end": 2251,
+          "kind": "text",
+          "label": null,
+          "article": "1",
+          "clause": "2",
+          "point": null,
+          "scope_kind": "quote",
+          "quoted_path": {
+            "article": "2a",
+            "clause": "1",
+            "point": null
+          }
+        },
+        {
+          "start": 2252,
+          "end": 2339,
+          "kind": "text",
+          "label": null,
+          "article": "1",
+          "clause": "2",
+          "point": null,
+          "scope_kind": "quote",
+          "quoted_path": {
+            "article": "2a",
+            "clause": "2",
+            "point": null
+          }
+        },
+        {
+          "start": 2340,
+          "end": 2357,
+          "kind": "clause",
+          "label": "3",
+          "article": "1",
+          "clause": "3",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2358,
+          "end": 2400,
+          "kind": "clause",
+          "label": "4",
+          "article": "1",
+          "clause": "4",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2401,
+          "end": 2534,
+          "kind": "text",
+          "label": null,
+          "article": "1",
+          "clause": "4",
+          "point": null,
+          "scope_kind": "quote",
+          "quoted_path": {
+            "article": "7",
+            "clause": "1",
+            "point": null
+          }
+        },
+        {
+          "start": 2535,
+          "end": 2561,
+          "kind": "clause",
+          "label": "5",
+          "article": "1",
+          "clause": "5",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2562,
+          "end": 2588,
+          "kind": "text",
+          "label": null,
+          "article": "1",
+          "clause": "5",
+          "point": null,
+          "scope_kind": "quote",
+          "quoted_path": {
+            "article": "8",
+            "clause": null,
+            "point": null
+          }
+        },
+        {
+          "start": 2589,
+          "end": 2789,
+          "kind": "text",
+          "label": null,
+          "article": "1",
+          "clause": "5",
+          "point": null,
+          "scope_kind": "quote",
+          "quoted_path": {
+            "article": "8",
+            "clause": null,
+            "point": null
+          }
+        },
+        {
+          "start": 2790,
+          "end": 2967,
+          "kind": "text",
+          "label": null,
+          "article": "1",
+          "clause": "5",
+          "point": null,
+          "scope_kind": "quote",
+          "quoted_path": {
+            "article": "8",
+            "clause": null,
+            "point": null
+          }
+        },
+        {
+          "start": 2968,
+          "end": 2993,
+          "kind": "article",
+          "label": "2",
+          "article": "2",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2994,
+          "end": 3050,
+          "kind": "text",
+          "label": null,
+          "article": "2",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 3051,
+          "end": 3081,
+          "kind": "article",
+          "label": "3",
+          "article": "3",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 3082,
+          "end": 3256,
+          "kind": "text",
+          "label": null,
+          "article": "3",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 3257,
+          "end": 3266,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3267,
+          "end": 3296,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3297,
+          "end": 3338,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3339,
+          "end": 3391,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3392,
+          "end": 3447,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3448,
+          "end": 3491,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3492,
+          "end": 3516,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3517,
+          "end": 3543,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3544,
+          "end": 3590,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3591,
+          "end": 3612,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3613,
+          "end": 3639,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3640,
+          "end": 3673,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3674,
+          "end": 3695,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3696,
+          "end": 3726,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3727,
+          "end": 3759,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3760,
+          "end": 3806,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3807,
+          "end": 3845,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3846,
+          "end": 3875,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3876,
+          "end": 3927,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3928,
+          "end": 3980,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 3981,
+          "end": 4026,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 4027,
+          "end": 4065,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 4066,
+          "end": 4099,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 4100,
+          "end": 4125,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 4126,
+          "end": 4139,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 4140,
+          "end": 4150,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 4151,
+          "end": 4158,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 4159,
+          "end": 4173,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        }
+      ],
+      "tables": [
+        {
+          "table_index": 0,
+          "source_start": 0,
+          "source_end": 147,
+          "kind": "layout",
+          "article": null,
+          "clause": null,
+          "point": null,
+          "facts": []
+        },
+        {
+          "table_index": 1,
+          "source_start": 3257,
+          "source_end": 4173,
+          "kind": "layout",
+          "article": null,
+          "clause": null,
+          "point": null,
+          "facts": []
+        }
+      ]
+    },
+    {
+      "document_id": "vbpl:176185",
+      "source_hash": "12d08b5af485f96d4145f0a179b46d6524a56549835b254ca4eed69f8e38aae0",
+      "source_text_sha256": "90fc511f0f9a7c947d4fda7b9811de8913f75e6e6e08c912e711723c3acea4ae",
+      "source_url": "https://vbpl.vn/van-ban/chi-tiet/176185",
+      "raw_html_path": "data/raw/vbpl-gateway-source-verify-20261106/artifacts/12d08b5af485f96d4145f0a179b46d6524a56549835b254ca4eed69f8e38aae0.html",
+      "units": [
+        {
+          "start": 0,
+          "end": 35,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 36,
+          "end": 70,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 71,
+          "end": 98,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 99,
+          "end": 121,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 122,
+          "end": 155,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 156,
+          "end": 164,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 165,
+          "end": 199,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 200,
+          "end": 241,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 242,
+          "end": 413,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 414,
+          "end": 622,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 623,
+          "end": 832,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 833,
+          "end": 879,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 880,
+          "end": 1021,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "preamble"
+        },
+        {
+          "start": 1022,
+          "end": 1047,
+          "kind": "article",
+          "label": "1",
+          "article": "1",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1048,
+          "end": 1188,
+          "kind": "clause",
+          "label": "1",
+          "article": "1",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 1189,
+          "end": 1546,
+          "kind": "point",
+          "label": "a",
+          "article": "1",
+          "clause": "1",
+          "point": "a",
+          "scope_kind": "body"
+        },
+        {
+          "start": 1547,
+          "end": 1851,
+          "kind": "point",
+          "label": "b",
+          "article": "1",
+          "clause": "1",
+          "point": "b",
+          "scope_kind": "body"
+        },
+        {
+          "start": 1852,
+          "end": 2224,
+          "kind": "clause",
+          "label": "2",
+          "article": "1",
+          "clause": "2",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2225,
+          "end": 2284,
+          "kind": "article",
+          "label": "2",
+          "article": "2",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2285,
+          "end": 2423,
+          "kind": "clause",
+          "label": "1",
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2424,
+          "end": 2489,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2490,
+          "end": 2491,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2492,
+          "end": 2547,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2548,
+          "end": 2549,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2550,
+          "end": 2617,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2618,
+          "end": 2732,
+          "kind": "text",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2733,
+          "end": 2740,
+          "kind": "text",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 2741,
+          "end": 2744,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2745,
+          "end": 2755,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2756,
+          "end": 2760,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2761,
+          "end": 2765,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2766,
+          "end": 2770,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2771,
+          "end": 2775,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2776,
+          "end": 2780,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2781,
+          "end": 2785,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2786,
+          "end": 2790,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2791,
+          "end": 2795,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2796,
+          "end": 2800,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2801,
+          "end": 2805,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2806,
+          "end": 2820,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2821,
+          "end": 2825,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2826,
+          "end": 2830,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2831,
+          "end": 2835,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2836,
+          "end": 2840,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2841,
+          "end": 2845,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2846,
+          "end": 2850,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2851,
+          "end": 2855,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2856,
+          "end": 2860,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2861,
+          "end": 2865,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2866,
+          "end": 2870,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2871,
+          "end": 2875,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2876,
+          "end": 2879,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2880,
+          "end": 2884,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2885,
+          "end": 2889,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2890,
+          "end": 2894,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2895,
+          "end": 2899,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2900,
+          "end": 2904,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2905,
+          "end": 2909,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2910,
+          "end": 2914,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2915,
+          "end": 2919,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2920,
+          "end": 2924,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2925,
+          "end": 2929,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2930,
+          "end": 2934,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2935,
+          "end": 2949,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2950,
+          "end": 2954,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2955,
+          "end": 2959,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2960,
+          "end": 2964,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2965,
+          "end": 2969,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2970,
+          "end": 2974,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2975,
+          "end": 2979,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2980,
+          "end": 2984,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2985,
+          "end": 2989,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2990,
+          "end": 2994,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 2995,
+          "end": 2999,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3000,
+          "end": 3004,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3005,
+          "end": 3008,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3009,
+          "end": 3013,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3014,
+          "end": 3018,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3019,
+          "end": 3023,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3024,
+          "end": 3028,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3029,
+          "end": 3033,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3034,
+          "end": 3038,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3039,
+          "end": 3043,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3044,
+          "end": 3048,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3049,
+          "end": 3053,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3054,
+          "end": 3058,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3059,
+          "end": 3073,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3074,
+          "end": 3078,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3079,
+          "end": 3083,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3084,
+          "end": 3088,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3089,
+          "end": 3093,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3094,
+          "end": 3098,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3099,
+          "end": 3103,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3104,
+          "end": 3108,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3109,
+          "end": 3113,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3114,
+          "end": 3118,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3119,
+          "end": 3123,
+          "kind": "table",
+          "label": null,
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3124,
+          "end": 3684,
+          "kind": "clause",
+          "label": "2",
+          "article": "2",
+          "clause": "2",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 3685,
+          "end": 3742,
+          "kind": "article",
+          "label": "3",
+          "article": "3",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 3743,
+          "end": 3879,
+          "kind": "clause",
+          "label": "1",
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 3880,
+          "end": 3953,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3954,
+          "end": 3955,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 3956,
+          "end": 4009,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4010,
+          "end": 4011,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4012,
+          "end": 4083,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4084,
+          "end": 4091,
+          "kind": "text",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 4092,
+          "end": 4095,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4096,
+          "end": 4100,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4101,
+          "end": 4105,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4106,
+          "end": 4110,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4111,
+          "end": 4115,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4116,
+          "end": 4120,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4121,
+          "end": 4125,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4126,
+          "end": 4130,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4131,
+          "end": 4135,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4136,
+          "end": 4140,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4141,
+          "end": 4155,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4156,
+          "end": 4160,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4161,
+          "end": 4165,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4166,
+          "end": 4170,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4171,
+          "end": 4175,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4176,
+          "end": 4180,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4181,
+          "end": 4185,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4186,
+          "end": 4190,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4191,
+          "end": 4195,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4196,
+          "end": 4200,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4201,
+          "end": 4204,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4205,
+          "end": 4209,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4210,
+          "end": 4214,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4215,
+          "end": 4219,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4220,
+          "end": 4224,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4225,
+          "end": 4229,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4230,
+          "end": 4234,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4235,
+          "end": 4239,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4240,
+          "end": 4244,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4245,
+          "end": 4249,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4250,
+          "end": 4264,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4265,
+          "end": 4269,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4270,
+          "end": 4274,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4275,
+          "end": 4279,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4280,
+          "end": 4284,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4285,
+          "end": 4289,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4290,
+          "end": 4294,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4295,
+          "end": 4299,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4300,
+          "end": 4304,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4305,
+          "end": 4309,
+          "kind": "table",
+          "label": null,
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "table"
+        },
+        {
+          "start": 4310,
+          "end": 4976,
+          "kind": "clause",
+          "label": "2",
+          "article": "3",
+          "clause": "2",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 4977,
+          "end": 5004,
+          "kind": "article",
+          "label": "4",
+          "article": "4",
+          "clause": null,
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 5005,
+          "end": 5145,
+          "kind": "clause",
+          "label": "1",
+          "article": "4",
+          "clause": "1",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 5146,
+          "end": 5400,
+          "kind": "clause",
+          "label": "2",
+          "article": "4",
+          "clause": "2",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 5401,
+          "end": 5541,
+          "kind": "clause",
+          "label": "3",
+          "article": "4",
+          "clause": "3",
+          "point": null,
+          "scope_kind": "body"
+        },
+        {
+          "start": 5542,
+          "end": 5555,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 5556,
+          "end": 5566,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 5567,
+          "end": 5574,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        },
+        {
+          "start": 5575,
+          "end": 5589,
+          "kind": "text",
+          "label": null,
+          "article": null,
+          "clause": null,
+          "point": null,
+          "scope_kind": "footer"
+        }
+      ],
+      "tables": [
+        {
+          "table_index": 0,
+          "source_start": 2424,
+          "source_end": 2617,
+          "kind": "formula",
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "facts": []
+        },
+        {
+          "table_index": 1,
+          "source_start": 2741,
+          "source_end": 3123,
+          "kind": "data",
+          "article": "2",
+          "clause": "1",
+          "point": null,
+          "facts": [
+            {
+              "key": "Trước 1995",
+              "value": "5,63"
+            },
+            {
+              "key": "1995",
+              "value": "4,78"
+            },
+            {
+              "key": "1996",
+              "value": "4,51"
+            },
+            {
+              "key": "1997",
+              "value": "4,37"
+            },
+            {
+              "key": "1998",
+              "value": "4,06"
+            },
+            {
+              "key": "1999",
+              "value": "3,89"
+            },
+            {
+              "key": "2000",
+              "value": "3,95"
+            },
+            {
+              "key": "2001",
+              "value": "3,97"
+            },
+            {
+              "key": "2002",
+              "value": "3,82"
+            },
+            {
+              "key": "2003",
+              "value": "3,70"
+            },
+            {
+              "key": "2004",
+              "value": "3,43"
+            },
+            {
+              "key": "2005",
+              "value": "3,17"
+            },
+            {
+              "key": "2006",
+              "value": "2,95"
+            },
+            {
+              "key": "2007",
+              "value": "2,72"
+            },
+            {
+              "key": "2008",
+              "value": "2,21"
+            },
+            {
+              "key": "2009",
+              "value": "2,07"
+            },
+            {
+              "key": "2010",
+              "value": "1,90"
+            },
+            {
+              "key": "2011",
+              "value": "1,60"
+            },
+            {
+              "key": "2012",
+              "value": "1,47"
+            },
+            {
+              "key": "2013",
+              "value": "1,37"
+            },
+            {
+              "key": "2014",
+              "value": "1,32"
+            },
+            {
+              "key": "2015",
+              "value": "1,31"
+            },
+            {
+              "key": "2016",
+              "value": "1,28"
+            },
+            {
+              "key": "2017",
+              "value": "1,23"
+            },
+            {
+              "key": "2018",
+              "value": "1,19"
+            },
+            {
+              "key": "2019",
+              "value": "1,16"
+            },
+            {
+              "key": "2020",
+              "value": "1,12"
+            },
+            {
+              "key": "2021",
+              "value": "1,10"
+            },
+            {
+              "key": "2022",
+              "value": "1,07"
+            },
+            {
+              "key": "2023",
+              "value": "1,04"
+            },
+            {
+              "key": "2024",
+              "value": "1,00"
+            },
+            {
+              "key": "2025",
+              "value": "1,00"
+            }
+          ]
+        },
+        {
+          "table_index": 2,
+          "source_start": 3880,
+          "source_end": 4083,
+          "kind": "formula",
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "facts": []
+        },
+        {
+          "table_index": 3,
+          "source_start": 4092,
+          "source_end": 4309,
+          "kind": "data",
+          "article": "3",
+          "clause": "1",
+          "point": null,
+          "facts": [
+            {
+              "key": "2008",
+              "value": "2,21"
+            },
+            {
+              "key": "2009",
+              "value": "2,07"
+            },
+            {
+              "key": "2010",
+              "value": "1,90"
+            },
+            {
+              "key": "2011",
+              "value": "1,60"
+            },
+            {
+              "key": "2012",
+              "value": "1,47"
+            },
+            {
+              "key": "2013",
+              "value": "1,37"
+            },
+            {
+              "key": "2014",
+              "value": "1,32"
+            },
+            {
+              "key": "2015",
+              "value": "1,31"
+            },
+            {
+              "key": "2016",
+              "value": "1,28"
+            },
+            {
+              "key": "2017",
+              "value": "1,23"
+            },
+            {
+              "key": "2018",
+              "value": "1,19"
+            },
+            {
+              "key": "2019",
+              "value": "1,16"
+            },
+            {
+              "key": "2020",
+              "value": "1,12"
+            },
+            {
+              "key": "2021",
+              "value": "1,10"
+            },
+            {
+              "key": "2022",
+              "value": "1,07"
+            },
+            {
+              "key": "2023",
+              "value": "1,04"
+            },
+            {
+              "key": "2024",
+              "value": "1,00"
+            },
+            {
+              "key": "2025",
+              "value": "1,00"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "pilot6-source-1-1",
+      "query": "Danh mục thiết bị dạy nghề được ban hành cho những nghề nào?",
+      "document_id": "vbpl:27903",
+      "evidence": [
+        {
+          "start": 1115,
+          "end": 1578,
+          "article": "1",
+          "clause": null,
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-1-2",
+      "query": "Thông tư 28/2012/TT-BLĐTBXH có hiệu lực từ ngày nào?",
+      "document_id": "vbpl:27903",
+      "evidence": [
+        {
+          "start": 1579,
+          "end": 1641,
+          "article": "2",
+          "clause": null,
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-1-3",
+      "query": "Các trường và đơn vị nào chịu trách nhiệm thi hành danh mục thiết bị dạy nghề?",
+      "document_id": "vbpl:27903",
+      "evidence": [
+        {
+          "start": 1642,
+          "end": 2168,
+          "article": "3",
+          "clause": null,
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-2-1",
+      "query": "Quy chế cuộc thi nghiên cứu khoa học kỹ thuật áp dụng cho học sinh cấp nào?",
+      "document_id": "vbpl:167013",
+      "evidence": [
+        {
+          "start": 829,
+          "end": 985,
+          "article": "1",
+          "clause": null,
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-2-2",
+      "query": "Thông tư 06/2024/TT-BGDĐT có hiệu lực từ ngày nào?",
+      "document_id": "vbpl:167013",
+      "evidence": [
+        {
+          "start": 1012,
+          "end": 1080,
+          "article": "2",
+          "clause": "1",
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-2-3",
+      "query": "Quy chế cuộc thi khoa học kỹ thuật năm 2024 thay thế những thông tư nào?",
+      "document_id": "vbpl:167013",
+      "evidence": [
+        {
+          "start": 1081,
+          "end": 1614,
+          "article": "2",
+          "clause": "2",
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-3-1",
+      "query": "Quy chuẩn hệ thống lưới điện được ban hành có ký hiệu gì?",
+      "document_id": "vbpl:183982",
+      "evidence": [
+        {
+          "start": 1235,
+          "end": 1367,
+          "article": "1",
+          "clause": null,
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-3-2",
+      "query": "Thông tư ban hành QCVN 26:2025/BCT có hiệu lực khi nào?",
+      "document_id": "vbpl:183982",
+      "evidence": [
+        {
+          "start": 1394,
+          "end": 1459,
+          "article": "2",
+          "clause": null,
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-3-3",
+      "query": "Cơ quan nào hướng dẫn kiểm tra việc tuân thủ quy chuẩn hệ thống lưới điện?",
+      "document_id": "vbpl:183982",
+      "evidence": [
+        {
+          "start": 1705,
+          "end": 1868,
+          "article": "3",
+          "clause": "2",
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-4-1",
+      "query": "Quy chuẩn thiết bị truy nhập vô tuyến băng tần 6 GHz có ký hiệu gì?",
+      "document_id": "vbpl:186138",
+      "evidence": [
+        {
+          "start": 1366,
+          "end": 1501,
+          "article": "1",
+          "clause": null,
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-4-2",
+      "query": "Thông tư 41/2025/TT-BKHCN có hiệu lực khi nào?",
+      "document_id": "vbpl:186138",
+      "evidence": [
+        {
+          "start": 1528,
+          "end": 1597,
+          "article": "2",
+          "clause": "1",
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-4-3",
+      "query": "Thiết bị mã HS 8517.62.51 áp dụng quy chuẩn nào thay thế QCVN 47:2015/BTTTT?",
+      "document_id": "vbpl:186138",
+      "evidence": [
+        {
+          "start": 1598,
+          "end": 2016,
+          "article": "2",
+          "clause": "2",
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-5-1",
+      "query": "Cục Bà mẹ và Trẻ em được phân cấp thẩm định điều chỉnh giấy phép hoạt động cho dịch vụ kỹ thuật nào?",
+      "document_id": "vbpl:187098",
+      "evidence": [
+        {
+          "start": 1771,
+          "end": 2339,
+          "article": "1",
+          "clause": "2",
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-5-2",
+      "query": "Thông tư 02/2026/TT-BYT có hiệu lực từ ngày nào?",
+      "document_id": "vbpl:187098",
+      "evidence": [
+        {
+          "start": 2994,
+          "end": 3050,
+          "article": "2",
+          "clause": null,
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-5-3",
+      "query": "Hồ sơ đã nộp trước ngày Thông tư 02/2026/TT-BYT có hiệu lực được giải quyết thế nào?",
+      "document_id": "vbpl:187098",
+      "evidence": [
+        {
+          "start": 3082,
+          "end": 3256,
+          "article": "3",
+          "clause": null,
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-6-1",
+      "query": "Điều chỉnh tiền lương đóng bảo hiểm xã hội trước năm 1995 áp dụng hệ số nào?",
+      "document_id": "vbpl:176185",
+      "evidence": [
+        {
+          "start": 2741,
+          "end": 3123,
+          "article": "2",
+          "clause": "1",
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-6-2",
+      "query": "Điều chỉnh thu nhập bảo hiểm xã hội tự nguyện năm 2008 áp dụng hệ số nào?",
+      "document_id": "vbpl:176185",
+      "evidence": [
+        {
+          "start": 4092,
+          "end": 4309,
+          "article": "3",
+          "clause": "1",
+          "point": null
+        }
+      ]
+    },
+    {
+      "query_id": "pilot6-source-6-3",
+      "query": "Thông tư 01/2025/TT-BLĐTBXH có hiệu lực và áp dụng từ ngày nào?",
+      "document_id": "vbpl:176185",
+      "evidence": [
+        {
+          "start": 5005,
+          "end": 5145,
+          "article": "4",
+          "clause": "1",
+          "point": null
+        }
+      ]
+    }
+  ]
+}

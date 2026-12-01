@@ -215,10 +215,194 @@ def test_full_sync_reports_progress_after_each_page(tmp_path) -> None:
         progress_reporter=events.append,
     )
 
-    service.sync(_manifest(), max_pages=None, max_discovery_passes=1)
+    manifest = _manifest()
+    manifest.checkpoint.stopped_reason = "ReadTimeout from previous run"
+    service.sync(manifest, max_pages=None, max_discovery_passes=1)
 
+    assert len(events) == 2  # one completed page and one final status
+    assert manifest.checkpoint.stopped_reason is None
     assert events[-1].page_number == 1
     assert events[-1].total_pages == 1
     assert events[-1].completed_count == 1
     assert events[-1].discovery_complete is True
+    state.close()
+
+
+def test_refresh_vbpl_retries_review_seed_without_duplicate_record(tmp_path) -> None:
+    from legal_assistant.ingestion.gateway_state import GatewaySyncState
+    from legal_assistant.ingestion.models import SeedRecord
+
+    calls = 0
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        nonlocal calls
+        calls += 1
+        return httpx.Response(200, json={"data": {"documentContent": {"content": "<p>Điều 1. Nội dung</p>"}}})
+
+    root = tmp_path / "refresh"
+    state = GatewaySyncState(root)
+    service = VBPLGatewaySyncService(
+        client=httpx.Client(transport=httpx.MockTransport(handler)),
+        store=RawStore(root),
+        api_base_url="https://example.test/api",
+        request_delay_seconds=0,
+        state=state,
+        status_scope="all",
+    )
+    seed = SeedRecord(
+        source_id="vbpl:1",
+        canonical_url="https://example.test/api/qtdc/public/doc/1",
+        api_detail_url="https://example.test/api/qtdc/public/doc/1",
+        discovered_at=datetime.now(UTC),
+        selection_bucket="review",
+        source_status_label="active",
+    )
+    manifest = _manifest()
+    service.refresh(manifest, [seed])
+    manifest.record_count = 0  # Simulate a checkpoint write failing after SQLite committed.
+    service.refresh(manifest, [seed])
+
+    assert calls == 1
+    assert state.counts() == (1, 1, 0)
+    assert manifest.record_count == 1
+    assert len((root / "records.jsonl").read_text(encoding="utf-8").splitlines()) == 1
+    assert manifest.pending_seeds == []
+    state.close()
+
+
+def test_refresh_vbpl_clears_pending_seed_after_success(tmp_path) -> None:
+    from legal_assistant.ingestion.gateway_state import GatewaySyncState
+    from legal_assistant.ingestion.models import SeedRecord
+
+    calls = 0
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        nonlocal calls
+        calls += 1
+        if calls == 1:
+            return httpx.Response(500)
+        return httpx.Response(200, json={"data": {"documentContent": {"content": "<p>Điều 1</p>"}}})
+
+    root = tmp_path / "refresh"
+    state = GatewaySyncState(root)
+    service = VBPLGatewaySyncService(
+        client=httpx.Client(transport=httpx.MockTransport(handler)),
+        store=RawStore(root),
+        api_base_url="https://example.test/api",
+        request_delay_seconds=0,
+        max_attempts=1,
+        state=state,
+        status_scope="all",
+    )
+    seed = SeedRecord(
+        source_id="vbpl:1",
+        canonical_url="https://example.test/api/qtdc/public/doc/1",
+        api_detail_url="https://example.test/api/qtdc/public/doc/1",
+        discovered_at=datetime.now(UTC),
+        selection_bucket="review",
+    )
+    manifest = _manifest()
+    service.refresh(manifest, [seed])
+    assert state.counts() == (1, 0, 1)
+    assert [item.source_id for item in manifest.pending_seeds] == [seed.source_id]
+
+    service.refresh(manifest, [seed])
+    assert state.counts() == (1, 1, 0)
+    assert manifest.pending_seeds == []
+    state.close()
+
+
+@pytest.mark.parametrize('full_catalog', [False, True])
+def test_list_only_discovery_records_ids_without_fetching_details(tmp_path, full_catalog: bool) -> None:
+    from legal_assistant.ingestion.gateway_state import GatewaySyncState
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        assert request.method == "POST"
+        payload = json.loads(request.content)
+        assert payload['sortBy'] == ('issueDate' if full_catalog else 'viewCount')
+        assert payload['sortByViewCount'] is (not full_catalog)
+        return httpx.Response(200, json={"data": {"total": 2, "items": [
+            {"id": 1, "effStatus": {"name": "active"}},
+            {"id": 2, "effStatus": {"name": "expired"}},
+        ]}})
+
+    root = tmp_path / "discovery"
+    state = GatewaySyncState(root)
+    service = VBPLGatewaySyncService(
+        client=httpx.Client(transport=httpx.MockTransport(handler)),
+        store=RawStore(root),
+        api_base_url="https://example.test/api",
+        request_delay_seconds=0,
+        state=state,
+        status_scope="all",
+        full_catalog=full_catalog,
+    )
+    manifest = _manifest()
+    service.sync(manifest, page_size=500, max_pages=None, list_only=True)
+
+    assert state.counts() == (2, 0, 0)
+    assert manifest.discovery_complete is True
+    assert len(manifest.discovery_artifacts) == 1
+    state.close()
+
+
+def test_discovery_completion_uses_current_pass_when_historical_ids_remain(tmp_path) -> None:
+    from legal_assistant.ingestion.gateway_state import GatewaySyncState
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.method == "POST":
+            return httpx.Response(200, json={"data": {"total": 1, "items": [{"id": 1, "effStatus": {"name": "active"}}]}})
+        return httpx.Response(200, json={"data": {"documentContent": {"content": "<p>Điều 1</p>"}}})
+
+    root = tmp_path / "raw"
+    state = GatewaySyncState(root)
+    state.mark_seen("vbpl:historical")
+    service = VBPLGatewaySyncService(
+        client=httpx.Client(transport=httpx.MockTransport(handler)),
+        store=RawStore(root),
+        api_base_url="https://example.test/api",
+        request_delay_seconds=0,
+        state=state,
+        status_scope="all",
+    )
+    manifest = _manifest()
+    service.sync(manifest, page_size=10, max_pages=None)
+
+    assert state.counts() == (2, 1, 0)
+    assert manifest.discovery_complete is True
+    state.close()
+
+
+def test_sync_retries_pending_id_once_when_listing_contains_it(tmp_path) -> None:
+    from legal_assistant.ingestion.gateway_state import GatewaySyncState
+    from legal_assistant.ingestion.models import SeedRecord
+
+    detail_calls = 0
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        nonlocal detail_calls
+        if request.method == "POST":
+            return httpx.Response(200, json={"data": {"total": 1, "items": [{"id": 1, "effStatus": {"name": "active"}}]}})
+        detail_calls += 1
+        return httpx.Response(500)
+
+    root = tmp_path / "raw"
+    state = GatewaySyncState(root)
+    state.mark_seen("vbpl:1")
+    state.mark_pending("vbpl:1")
+    manifest = _manifest()
+    manifest.pending_seeds = [SeedRecord(
+        source_id="vbpl:1", canonical_url="https://example.test/doc/1",
+        api_detail_url="https://example.test/api/qtdc/public/doc/1",
+        discovered_at=datetime.now(UTC), selection_bucket="review", source_status_label="active",
+    )]
+    service = VBPLGatewaySyncService(
+        client=httpx.Client(transport=httpx.MockTransport(handler)),
+        store=RawStore(root), api_base_url="https://example.test/api",
+        request_delay_seconds=0, max_attempts=1, state=state, status_scope="all",
+    )
+    service.sync(manifest, page_size=10, max_pages=None)
+
+    assert detail_calls == 1
+    assert state.counts() == (1, 0, 1)
     state.close()
