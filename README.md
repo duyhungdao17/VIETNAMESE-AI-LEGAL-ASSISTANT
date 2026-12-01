@@ -310,11 +310,12 @@ python -m legal_assistant.cli sync-vbpl `
   --api-base-url $gatewayBaseUrl `
   --dataset-version vbpl-gateway-full-v1 `
   --status-scope all `
+  --full-catalog `
   --all-pages `
   --max-discovery-passes 3 `
-  --page-size 10 `
+  --page-size 500 `
   --request-delay-seconds 1.5 `
   --confirm-public-source-access
 ```
 
-Full sync writes immutable artifacts and `records.jsonl`; `sync-state.sqlite3` is mutable resume state only. Completion requires a complete listing pass with unique document IDs equal to the stable gateway total. After three full listing passes without that coverage, the manifest remains `discovery_incomplete`; resume or investigate rather than treating the corpus as complete.
+`--full-catalog` requests the gateway's issue-date listing without its view-count subset filter. Without it, even `--status-scope all` covers only the smaller view-count listing. Use a new dataset version when switching this option; the resume configuration rejects scope changes. Full sync writes immutable artifacts and `records.jsonl`; `sync-state.sqlite3` is mutable resume state only. Completion requires a complete listing pass with unique document IDs equal to the stable gateway total. After three full listing passes without that coverage, the manifest remains `discovery_incomplete`; resume or investigate rather than treating the corpus as complete.

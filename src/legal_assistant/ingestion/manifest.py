@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+from time import sleep
 from uuid import uuid4
 
 from .models import DatasetManifest
@@ -14,7 +15,17 @@ def write_manifest(dataset_root: Path, manifest: DatasetManifest) -> Path:
     target = dataset_root / MANIFEST_NAME
     temporary = dataset_root / f".{MANIFEST_NAME}.{uuid4().hex}.tmp"
     temporary.write_text(manifest.model_dump_json(indent=2), encoding="utf-8")
-    temporary.replace(target)
+    try:
+        for attempt in range(6):
+            try:
+                temporary.replace(target)
+                break
+            except PermissionError as error:
+                if getattr(error, "winerror", None) not in (5, 32) or attempt == 5:
+                    raise
+                sleep(0.1 * 2**attempt)
+    finally:
+        temporary.unlink(missing_ok=True)
     return target
 
 

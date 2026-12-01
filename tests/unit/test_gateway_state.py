@@ -40,3 +40,17 @@ def test_gateway_state_recovers_completed_record_from_append_log(tmp_path) -> No
     resumed = GatewaySyncState(tmp_path)
     assert resumed.is_completed("vbpl:9") is True
     resumed.close()
+
+
+def test_gateway_state_marks_discovery_page_seen_in_one_batch(tmp_path) -> None:
+    from legal_assistant.ingestion.gateway_state import GatewaySyncState
+
+    state = GatewaySyncState(tmp_path)
+    state.mark_seen("vbpl:1")
+    state.mark_seen_many(["vbpl:1", "vbpl:2", "vbpl:3"])
+    assert state.counts() == (3, 0, 0)
+    state.close()
+
+    resumed = GatewaySyncState(tmp_path)
+    assert resumed.has_seen("vbpl:3") is True
+    resumed.close()

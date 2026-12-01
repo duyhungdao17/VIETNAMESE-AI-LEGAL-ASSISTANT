@@ -1,0 +1,152 @@
+[
+  {
+    "source_id": "vbpl:184065",
+    "root": "D:\\WorkSpace\\side_project\\legal_assistant\\data\\raw\\vbpl-gateway-source-verify-20261106",
+    "dataset_version": "vbpl-gateway-source-verify-20261106",
+    "source_identifier": "vbpl",
+    "source_base_url": "https://vbpl-bientap-gateway.moj.gov.vn/api",
+    "fetched_at": "2026-11-06T04:27:48.040610+00:00",
+    "record": {
+      "source_id": "vbpl:184065",
+      "canonical_url": "https://vbpl.vn/van-ban/chi-tiet/184065",
+      "artifacts": [
+        {
+          "artifact_id": "sha256:aa04c89cf5d9b4892bfaff75eeb034f3a2984b455a0eda5a24ebb66c4a42dd67",
+          "kind": "document_json",
+          "source_id": "vbpl:184065",
+          "source_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/184065",
+          "fetched_at": "2026-11-06T04:27:48.040610Z",
+          "sha256": "aa04c89cf5d9b4892bfaff75eeb034f3a2984b455a0eda5a24ebb66c4a42dd67",
+          "relative_path": "artifacts/aa04c89cf5d9b4892bfaff75eeb034f3a2984b455a0eda5a24ebb66c4a42dd67.json",
+          "media_type": "application/json",
+          "http_status": 200,
+          "source_artifact_id": null
+        },
+        {
+          "artifact_id": "sha256:6290ee120570a1a3d3f5a304d26bce025f55c2a97f6575caf1b20ba21ec5b033",
+          "kind": "document_html",
+          "source_id": "vbpl:184065",
+          "source_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/184065",
+          "fetched_at": "2026-11-06T04:27:48.040610Z",
+          "sha256": "6290ee120570a1a3d3f5a304d26bce025f55c2a97f6575caf1b20ba21ec5b033",
+          "relative_path": "artifacts/6290ee120570a1a3d3f5a304d26bce025f55c2a97f6575caf1b20ba21ec5b033.html",
+          "media_type": "text/html; charset=utf-8",
+          "http_status": 200,
+          "source_artifact_id": "sha256:aa04c89cf5d9b4892bfaff75eeb034f3a2984b455a0eda5a24ebb66c4a42dd67"
+        }
+      ],
+      "pdf_extractions": [],
+      "source_status_label": "Hết hiệu lực toàn bộ",
+      "selection_bucket": "unclassified",
+      "deduplicates_artifact_id": null,
+      "errors": []
+    },
+    "history": [
+      {
+        "dataset_version": "vbpl-gateway-source-verify-20261106",
+        "fetched_at": "2026-11-06T04:27:48.040610+00:00",
+        "root": "D:\\WorkSpace\\side_project\\legal_assistant\\data\\raw\\vbpl-gateway-source-verify-20261106"
+      }
+    ]
+  },
+  {
+    "source_id": "vbpl:139892",
+    "root": "D:\\WorkSpace\\side_project\\legal_assistant\\data\\raw\\vbpl-gateway-source-verify-20261106",
+    "dataset_version": "vbpl-gateway-source-verify-20261106",
+    "source_identifier": "vbpl",
+    "source_base_url": "https://vbpl-bientap-gateway.moj.gov.vn/api",
+    "fetched_at": "2026-11-06T06:24:41.239436+00:00",
+    "record": {
+      "source_id": "vbpl:139892",
+      "canonical_url": "https://vbpl.vn/van-ban/chi-tiet/139892",
+      "artifacts": [
+        {
+          "artifact_id": "sha256:893115a88351cc996e79da01413486ebf6b67e7fc3e1f9dc6c6fec9190daad77",
+          "kind": "document_json",
+          "source_id": "vbpl:139892",
+          "source_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/139892",
+          "fetched_at": "2026-11-06T06:24:41.239436Z",
+          "sha256": "893115a88351cc996e79da01413486ebf6b67e7fc3e1f9dc6c6fec9190daad77",
+          "relative_path": "artifacts/893115a88351cc996e79da01413486ebf6b67e7fc3e1f9dc6c6fec9190daad77.json",
+          "media_type": "application/json",
+          "http_status": 200,
+          "source_artifact_id": null
+        },
+        {
+          "artifact_id": "sha256:99ce5d4d6f224ce2122a6f5d1f1d7d1d9ad2284654b5e43cafa965fb57cd9b83",
+          "kind": "document_html",
+          "source_id": "vbpl:139892",
+          "source_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/139892",
+          "fetched_at": "2026-11-06T06:24:41.239436Z",
+          "sha256": "99ce5d4d6f224ce2122a6f5d1f1d7d1d9ad2284654b5e43cafa965fb57cd9b83",
+          "relative_path": "artifacts/99ce5d4d6f224ce2122a6f5d1f1d7d1d9ad2284654b5e43cafa965fb57cd9b83.html",
+          "media_type": "text/html; charset=utf-8",
+          "http_status": 200,
+          "source_artifact_id": "sha256:893115a88351cc996e79da01413486ebf6b67e7fc3e1f9dc6c6fec9190daad77"
+        }
+      ],
+      "pdf_extractions": [],
+      "source_status_label": "Hết hiệu lực một phần",
+      "selection_bucket": "partially_expired",
+      "deduplicates_artifact_id": null,
+      "errors": []
+    },
+    "history": [
+      {
+        "dataset_version": "vbpl-gateway-source-verify-20261106",
+        "fetched_at": "2026-11-06T06:24:41.239436+00:00",
+        "root": "D:\\WorkSpace\\side_project\\legal_assistant\\data\\raw\\vbpl-gateway-source-verify-20261106"
+      }
+    ]
+  },
+  {
+    "source_id": "vbpl:25164",
+    "root": "D:\\WorkSpace\\side_project\\legal_assistant\\data\\raw\\vbpl-gateway-source-verify-20261106",
+    "dataset_version": "vbpl-gateway-source-verify-20261106",
+    "source_identifier": "vbpl",
+    "source_base_url": "https://vbpl-bientap-gateway.moj.gov.vn/api",
+    "fetched_at": "2026-11-06T06:40:48.725323+00:00",
+    "record": {
+      "source_id": "vbpl:25164",
+      "canonical_url": "https://vbpl.vn/van-ban/chi-tiet/25164",
+      "artifacts": [
+        {
+          "artifact_id": "sha256:f793459a401ac7df1132c1d51cdfde0db3bf7297937b3b706053e265415db5ad",
+          "kind": "document_json",
+          "source_id": "vbpl:25164",
+          "source_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/25164",
+          "fetched_at": "2026-11-06T06:40:48.725323Z",
+          "sha256": "f793459a401ac7df1132c1d51cdfde0db3bf7297937b3b706053e265415db5ad",
+          "relative_path": "artifacts/f793459a401ac7df1132c1d51cdfde0db3bf7297937b3b706053e265415db5ad.json",
+          "media_type": "application/json",
+          "http_status": 200,
+          "source_artifact_id": null
+        },
+        {
+          "artifact_id": "sha256:29c2ff22b9d7858f457149db8158504b2fd7b951803e97f57ab7f4343e85a4f8",
+          "kind": "document_html",
+          "source_id": "vbpl:25164",
+          "source_url": "https://vbpl-bientap-gateway.moj.gov.vn/api/qtdc/public/doc/25164",
+          "fetched_at": "2026-11-06T06:40:48.725323Z",
+          "sha256": "29c2ff22b9d7858f457149db8158504b2fd7b951803e97f57ab7f4343e85a4f8",
+          "relative_path": "artifacts/29c2ff22b9d7858f457149db8158504b2fd7b951803e97f57ab7f4343e85a4f8.html",
+          "media_type": "text/html; charset=utf-8",
+          "http_status": 200,
+          "source_artifact_id": "sha256:f793459a401ac7df1132c1d51cdfde0db3bf7297937b3b706053e265415db5ad"
+        }
+      ],
+      "pdf_extractions": [],
+      "source_status_label": "Còn hiệu lực",
+      "selection_bucket": "active",
+      "deduplicates_artifact_id": null,
+      "errors": []
+    },
+    "history": [
+      {
+        "dataset_version": "vbpl-gateway-source-verify-20261106",
+        "fetched_at": "2026-11-06T06:40:48.725323+00:00",
+        "root": "D:\\WorkSpace\\side_project\\legal_assistant\\data\\raw\\vbpl-gateway-source-verify-20261106"
+      }
+    ]
+  }
+]

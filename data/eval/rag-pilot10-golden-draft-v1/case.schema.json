@@ -1,0 +1,251 @@
+{
+  "$defs": {
+    "ExpectedClaim": {
+      "properties": {
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "evidence_ids"
+      ],
+      "title": "ExpectedClaim",
+      "type": "object"
+    },
+    "RAGEvidence": {
+      "properties": {
+        "document_id": {
+          "title": "Document Id",
+          "type": "string"
+        },
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "exclusiveMinimum": 0,
+          "title": "End",
+          "type": "integer"
+        },
+        "article": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Article"
+        },
+        "clause": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Clause"
+        },
+        "point": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Point"
+        },
+        "human_reviewed": {
+          "default": false,
+          "title": "Human Reviewed",
+          "type": "boolean"
+        },
+        "source_hash": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Hash"
+        },
+        "evidence_id": {
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "source_url": {
+          "title": "Source Url",
+          "type": "string"
+        },
+        "source_text_sha256": {
+          "title": "Source Text Sha256",
+          "type": "string"
+        },
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "document_id",
+        "start",
+        "end",
+        "evidence_id",
+        "source_url",
+        "source_text_sha256",
+        "quote"
+      ],
+      "title": "RAGEvidence",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "case_id": {
+      "title": "Case Id",
+      "type": "string"
+    },
+    "query": {
+      "minLength": 1,
+      "title": "Query",
+      "type": "string"
+    },
+    "answerable": {
+      "title": "Answerable",
+      "type": "boolean"
+    },
+    "reference_answer": {
+      "minLength": 1,
+      "title": "Reference Answer",
+      "type": "string"
+    },
+    "expected_claims": {
+      "items": {
+        "$ref": "#/$defs/ExpectedClaim"
+      },
+      "title": "Expected Claims",
+      "type": "array"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "#/$defs/RAGEvidence"
+      },
+      "title": "Evidence",
+      "type": "array"
+    },
+    "expected_behavior": {
+      "enum": [
+        "answer",
+        "abstain",
+        "clarify"
+      ],
+      "title": "Expected Behavior",
+      "type": "string"
+    },
+    "question_type": {
+      "enum": [
+        "lookup",
+        "paraphrase",
+        "multi_evidence",
+        "unanswerable"
+      ],
+      "title": "Question Type",
+      "type": "string"
+    },
+    "family_id": {
+      "title": "Family Id",
+      "type": "string"
+    },
+    "as_of_date": {
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "As Of Date"
+    },
+    "corpus_scope": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Corpus Scope",
+      "type": "array"
+    },
+    "split": {
+      "const": "regression",
+      "default": "regression",
+      "title": "Split",
+      "type": "string"
+    },
+    "review_status": {
+      "default": "pending",
+      "enum": [
+        "pending",
+        "accepted"
+      ],
+      "title": "Review Status",
+      "type": "string"
+    },
+    "reviewer": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reviewer"
+    },
+    "rationale": {
+      "title": "Rationale",
+      "type": "string"
+    }
+  },
+  "required": [
+    "case_id",
+    "query",
+    "answerable",
+    "reference_answer",
+    "expected_claims",
+    "evidence",
+    "expected_behavior",
+    "question_type",
+    "family_id",
+    "corpus_scope",
+    "rationale"
+  ],
+  "title": "RagQACase",
+  "type": "object"
+}

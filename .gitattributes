@@ -1,0 +1,5 @@
+# Hash-bound evaluation snapshots must retain their exact bytes on every OS.
+data/eval/** -text whitespace=cr-at-eol
+# Parser and lock fingerprints must be reproducible across checkouts.
+src/**/*.py text eol=lf
+uv.lock text eol=lf

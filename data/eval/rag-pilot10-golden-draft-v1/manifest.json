@@ -1,0 +1,63 @@
+{
+  "schema_version": "rag-qa-dataset-v1",
+  "dataset_version": "rag-pilot10-golden-draft-v1",
+  "status": "pending_human_qa_review",
+  "created_at": "2026-11-29T17:59:01.302033+00:00",
+  "split": "regression",
+  "evaluation_only": true,
+  "annotation_origin": "agent_source_audited_draft",
+  "case_count": 30,
+  "answerable_count": 24,
+  "unanswerable_count": 6,
+  "document_ids": [
+    "vbpl:184065",
+    "vbpl:139892",
+    "vbpl:25164"
+  ],
+  "document_count": 3,
+  "source_pilot": "data\\processed\\chunking-pilot10-ab-20261118-v3\\enhanced",
+  "source_pilot_manifest_sha256": "b823b735a1c452ebec4853787e02021cf7eb50874959e7e8a7b3a3d1f9117ad6",
+  "source_parser_sha256": "a1d3ad328ae4f587b1737654fbf850a6c9f93935540be01f7996d92a4cee3fbf",
+  "source_review_sha256": "df96ac878174f2b002a90abdbb686454c9e93a67aa813b2a49985ef274e61ab0",
+  "source_review_all_bindings_valid": false,
+  "source_review_errors": [
+    "CSV row 157: immutable point changed",
+    "CSV row 164: immutable point changed",
+    "CSV row 266: immutable point changed",
+    "CSV row 302: immutable point changed",
+    "CSV row 313: immutable point changed",
+    "CSV row 319: immutable point changed",
+    "CSV row 330: immutable point changed",
+    "CSV row 340: immutable point changed",
+    "CSV row 379: immutable point changed",
+    "CSV row 483: immutable point changed",
+    "CSV row 556: immutable point changed"
+  ],
+  "source_review_decisions": {
+    "accept": 550,
+    "reject": 0,
+    "discovery": 26,
+    "pending": 0
+  },
+  "evidence_policy": "Only exact raw-source-visible spans in accepted CSV rows with unchanged bindings. No chunk IDs in evidence. All evidence items are required, not alternatives.",
+  "scope_policy": "Questions and negative labels are restricted to these three snapshots (or the manifest document_ids for another run), not the entire legal corpus. No current-law applicability claim.",
+  "review_policy": "All cases pending; chunk acceptance never promotes QA. Human accept checks query, answer, conditions/exceptions, evidence sufficiency and expected behavior. Do not use evaluation labels for training/prompt tuning.",
+  "automation_checks": [
+    "schema",
+    "raw JSON/HTML hashes and identity",
+    "source offsets and exact quote",
+    "frozen body path",
+    "source-bound accepted spans",
+    "claim-to-evidence links"
+  ],
+  "semantic_answer_entailment_human_verified": false,
+  "initial_review_sha256": "44e8b2f337f8e50b50085f4ec980a6326f00ac527130de3059b1ca183e549dde",
+  "output_sha256": {
+    "case.schema.json": "4843e933be94f32c5cab966b50ef7b18dbc827fa4ca89cb72b1ce93acf0b7ddc",
+    "cases.jsonl": "6f030966478d4da01199d0641cbb667bc45c610fa7c2ab2323f70172be7508c4",
+    "review.html": "8a82d893871b1a967ff78391848c3a473c4e2946996665f096dbe133fa94c123",
+    "seed.json": "7ad728955eab97084c2106d83724a09281f120db7a6c99064ca25e59e8a168ab",
+    "source-documents.jsonl": "c3383df36125053b6445caf9e88ac8741faefb735608cb7d7bcb1811562cc2de",
+    "source-references.json": "5243a59968400ea710d8057955f3dd79d44cf43913b765e556e61e55dcbde94a"
+  }
+}

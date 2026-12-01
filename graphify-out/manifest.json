@@ -1,0 +1,596 @@
+{
+  "pyproject.toml": {
+    "mtime": 1790068062.9241402,
+    "seen": 1793437217.4130085,
+    "ast_hash": "9e7285f8d75d0eca7db2aa3a6b4c4db9",
+    "semantic_hash": "9e7285f8d75d0eca7db2aa3a6b4c4db9"
+  },
+  "src/legal_assistant/__init__.py": {
+    "mtime": 1790068062.924614,
+    "seen": 1793437217.4130085,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "src/legal_assistant/cli.py": {
+    "mtime": 1795975130.1428206,
+    "seen": 1795975159.1041715,
+    "ast_hash": "36827ce9bbfbc92ed8c4b1155ecdc816",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/__init__.py": {
+    "mtime": 1790696492.7523527,
+    "seen": 1793437217.4130085,
+    "ast_hash": "accb7e786e002d14a6b3cf3a9f7e318e",
+    "semantic_hash": "accb7e786e002d14a6b3cf3a9f7e318e"
+  },
+  "src/legal_assistant/corpus/audit.py": {
+    "mtime": 1793865470.9076655,
+    "seen": 1793865534.4766526,
+    "ast_hash": "09068369e84f8850d65746519773ac0a",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/chunking.py": {
+    "mtime": 1794799999.720699,
+    "seen": 1794800305.4826715,
+    "ast_hash": "ee05392b7fe4f266a66bb0135433c91f",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/evaluation.py": {
+    "mtime": 1794464610.7694378,
+    "seen": 1794511313.4152982,
+    "ast_hash": "fc80e44ba084950a1db50f161681d905",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/normalize.py": {
+    "mtime": 1794945767.4204574,
+    "seen": 1794946099.468002,
+    "ast_hash": "e530f439fb967b123ebf46a40159a779",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/pilot.py": {
+    "mtime": 1794799777.573135,
+    "seen": 1794800305.4826715,
+    "ast_hash": "7a29354b4294b29b9f05b4bfea62773b",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/ingestion/__init__.py": {
+    "mtime": 1790068062.925612,
+    "seen": 1793437217.4130085,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "src/legal_assistant/ingestion/crawler.py": {
+    "mtime": 1790125085.1567836,
+    "seen": 1793437217.4130085,
+    "ast_hash": "2f486c72b8070bb423f9f5ddd41e0edf",
+    "semantic_hash": "2f486c72b8070bb423f9f5ddd41e0edf"
+  },
+  "src/legal_assistant/ingestion/discovery.py": {
+    "mtime": 1790125085.262557,
+    "seen": 1793437217.4130085,
+    "ast_hash": "f338dfe89dd908b7d490f4071df2c515",
+    "semantic_hash": "f338dfe89dd908b7d490f4071df2c515"
+  },
+  "src/legal_assistant/ingestion/gateway.py": {
+    "mtime": 1793994451.190428,
+    "seen": 1793994474.6459208,
+    "ast_hash": "82cbd382e0df3dd777f6ceb79f27c26e",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/ingestion/gateway_state.py": {
+    "mtime": 1793465876.5603795,
+    "seen": 1793465932.6652439,
+    "ast_hash": "c9279faeb8f2fc39b56ab8102971f2cf",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/ingestion/manifest.py": {
+    "mtime": 1793908123.6207106,
+    "seen": 1793908147.9850643,
+    "ast_hash": "40b034bb6e7b82c1e6308a34a8481912",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/ingestion/models.py": {
+    "mtime": 1790360999.8806565,
+    "seen": 1793437217.4130085,
+    "ast_hash": "e8746278f6362ebb690db2112dd44c4b",
+    "semantic_hash": "e8746278f6362ebb690db2112dd44c4b"
+  },
+  "src/legal_assistant/ingestion/pdf_extract.py": {
+    "mtime": 1790068062.9276147,
+    "seen": 1793437217.4130085,
+    "ast_hash": "faf0662b306e0b92d3364a78f066979d",
+    "semantic_hash": "faf0662b306e0b92d3364a78f066979d"
+  },
+  "src/legal_assistant/ingestion/storage.py": {
+    "mtime": 1790068062.9285512,
+    "seen": 1793437217.4140139,
+    "ast_hash": "3b13e741c87a1ed3e88c6666d0ffb086",
+    "semantic_hash": "3b13e741c87a1ed3e88c6666d0ffb086"
+  },
+  "tests/unit/test_cli.py": {
+    "mtime": 1796113648.2875454,
+    "seen": 1796113845.588285,
+    "ast_hash": "a18ffa687a03646e5259da117c2eface",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_corpus_pipeline.py": {
+    "mtime": 1793865435.277437,
+    "seen": 1793865534.4766526,
+    "ast_hash": "f9692bbf6c401b76f4826ac34fca247e",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_crawler.py": {
+    "mtime": 1790125085.2655168,
+    "seen": 1793437217.4140139,
+    "ast_hash": "2fc0d9d4c9a0431891446f4c20171341",
+    "semantic_hash": "2fc0d9d4c9a0431891446f4c20171341"
+  },
+  "tests/unit/test_discovery.py": {
+    "mtime": 1790125085.2660806,
+    "seen": 1793437217.4140139,
+    "ast_hash": "64efd8bcfb0b1a772f65c58ba1463869",
+    "semantic_hash": "64efd8bcfb0b1a772f65c58ba1463869"
+  },
+  "tests/unit/test_gateway_state.py": {
+    "mtime": 1793465861.2558098,
+    "seen": 1793465932.6652439,
+    "ast_hash": "97aa5a99d340baa9e721dcc9ebb130c3",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_gateway_sync.py": {
+    "mtime": 1793994434.6343122,
+    "seen": 1793994474.6459208,
+    "ast_hash": "ccc9a5e2f893b7ed4377cce7b91ff7e3",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_manifest.py": {
+    "mtime": 1793908088.479602,
+    "seen": 1793908147.9850643,
+    "ast_hash": "907c557d1d22aa93c7afc85370d9bd76",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_models.py": {
+    "mtime": 1790359353.4490948,
+    "seen": 1793437217.4140139,
+    "ast_hash": "89788584a47b55b37d35955ee5a40cd9",
+    "semantic_hash": "89788584a47b55b37d35955ee5a40cd9"
+  },
+  "tests/unit/test_pdf_extract.py": {
+    "mtime": 1790068062.930599,
+    "seen": 1793437217.4140139,
+    "ast_hash": "6db20b4321816c55c8e54348bfa1d106",
+    "semantic_hash": "6db20b4321816c55c8e54348bfa1d106"
+  },
+  "tests/unit/test_resume_safety.py": {
+    "mtime": 1790068062.930599,
+    "seen": 1793437217.4140139,
+    "ast_hash": "4e9e752a85bae62481f07fe4bf89ec15",
+    "semantic_hash": "4e9e752a85bae62481f07fe4bf89ec15"
+  },
+  "tests/unit/test_safety.py": {
+    "mtime": 1790068062.930599,
+    "seen": 1793437217.4140139,
+    "ast_hash": "9d52f7549ccff912197fe6f3f9443f1e",
+    "semantic_hash": "9d52f7549ccff912197fe6f3f9443f1e"
+  },
+  "tests/unit/test_storage.py": {
+    "mtime": 1790068062.930599,
+    "seen": 1793437217.4140139,
+    "ast_hash": "1002e616d35685b8f112c1f9dacd2a77",
+    "semantic_hash": "1002e616d35685b8f112c1f9dacd2a77"
+  },
+  ".codex/hooks.json": {
+    "mtime": 1793437490.6315014,
+    "seen": 1793462433.543059,
+    "ast_hash": "f29301b037119479667b9c5a76d6d88a",
+    "semantic_hash": ""
+  },
+  ".agents/skills/docker-smoke-test/SKILL.md": {
+    "mtime": 1790024313.572263,
+    "seen": 1793462433.543059,
+    "ast_hash": "78719f44c5cb7028d82d4b3a7b7cedaa",
+    "semantic_hash": ""
+  },
+  ".agents/skills/legal-citation-audit/SKILL.md": {
+    "mtime": 1790024270.7576811,
+    "seen": 1793462433.543059,
+    "ast_hash": "4454ca3e642cf6c8bb783db3413affaa",
+    "semantic_hash": ""
+  },
+  ".agents/skills/legal-data-ingestion/SKILL.md": {
+    "mtime": 1790023976.0464463,
+    "seen": 1793462433.543059,
+    "ast_hash": "5c18a2e7582a759284f9082f2c497f2d",
+    "semantic_hash": ""
+  },
+  ".agents/skills/legal-document-normalization/SKILL.md": {
+    "mtime": 1790024016.367455,
+    "seen": 1793462433.543059,
+    "ast_hash": "1c690b41c73075d5cb5a6c8a176bd008",
+    "semantic_hash": ""
+  },
+  ".agents/skills/legal-hierarchical-chunking/SKILL.md": {
+    "mtime": 1790024071.2985985,
+    "seen": 1793462433.543059,
+    "ast_hash": "29577b800c94786a8b314a20e66505c8",
+    "semantic_hash": ""
+  },
+  ".agents/skills/legal-rag-evaluation/SKILL.md": {
+    "mtime": 1790024214.9834373,
+    "seen": 1793462433.543059,
+    "ast_hash": "93526c59785444b3aa2e1e9ea6bc76ce",
+    "semantic_hash": ""
+  },
+  ".agents/skills/legal-rag-retrieval/SKILL.md": {
+    "mtime": 1790024152.0346742,
+    "seen": 1793462433.543059,
+    "ast_hash": "1d6ef5a36e9ac6ce9654636c5f8ad6ef",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1793437490.5956564,
+    "seen": 1793462433.543059,
+    "ast_hash": "a70efe1f5b12fed98fd9e3186bbc2afb",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1793994551.2666,
+    "seen": 1793994565.2311482,
+    "ast_hash": "dda81398735097d98bf7b27432f83c9b",
+    "semantic_hash": ""
+  },
+  "docs/corpus-pipeline.md": {
+    "mtime": 1795975525.4224553,
+    "seen": 1795975579.1842508,
+    "ast_hash": "213e473fe9897ef5330045758aa797b8",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/ingestion/merge.py": {
+    "mtime": 1793508400.151163,
+    "seen": 1793559836.4238546,
+    "ast_hash": "0481ad2c77f21bd23478e00e7e7317aa",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_merge_vbpl.py": {
+    "mtime": 1793509379.4474864,
+    "seen": 1793559836.4238546,
+    "ast_hash": "a601e9855b2e3a77c27c19aa7382ee6d",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/compare.py": {
+    "mtime": 1793994080.6578958,
+    "seen": 1793994089.2599378,
+    "ast_hash": "f356296b136322fcd1c918ecc9f4adc4",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_corpus_compare.py": {
+    "mtime": 1793994067.5132203,
+    "seen": 1793994089.2599378,
+    "ast_hash": "2c0a45ada063c6a8f8cf424abaf092bf",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/review.py": {
+    "mtime": 1794799817.0915618,
+    "seen": 1794800305.4826715,
+    "ast_hash": "86744d992e0f91e9794d5e14b8c0b9c5",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/verified.py": {
+    "mtime": 1794945767.4214625,
+    "seen": 1794946099.468002,
+    "ast_hash": "9c8eec5db0c9e13c72905430f1aae6c0",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_chunk_metrics.py": {
+    "mtime": 1794464591.7352743,
+    "seen": 1794511313.4152982,
+    "ast_hash": "d82e6c88ae6f4243791a5ae560cbc32e",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_chunk_review.py": {
+    "mtime": 1794464518.2618957,
+    "seen": 1794511313.4152982,
+    "ast_hash": "a0e5adc6a8836e4ccf283339e4719d62",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_hierarchy_safety.py": {
+    "mtime": 1794464573.236447,
+    "seen": 1794511313.4152982,
+    "ast_hash": "2cf97d736c1ba10ad24d2eec6edd6979",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_verified_pilot.py": {
+    "mtime": 1794511422.770991,
+    "seen": 1794511485.6470845,
+    "ast_hash": "8aa8809aa46d50d066da4e69120022f1",
+    "semantic_hash": ""
+  },
+  "docs/chunking-pilot-implementation.md": {
+    "mtime": 1794511375.601642,
+    "seen": 1794511485.6470845,
+    "ast_hash": "e46fb75978cdd21fdd3e9e542e9bfb21",
+    "semantic_hash": ""
+  },
+  "docs/verified-hierarchy-pilot.md": {
+    "mtime": 1794511504.089979,
+    "seen": 1794800305.4826715,
+    "ast_hash": "1c3e9a41d53cdacd072f1cb47a24fac1",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-11-12T19-24-27-636Z.yml": {
+    "mtime": 1794511467.6414316,
+    "seen": 1794511485.6470845,
+    "ast_hash": "8904163bb39dae4bb0dc5bd016337edb",
+    "semantic_hash": ""
+  },
+  "data/eval/chunking-pilot6-reference-v1.json": {
+    "mtime": 1794773976.905786,
+    "seen": 1794800305.4826715,
+    "ast_hash": "7772e47f92b08ac1fb6d24d9d4ba9c50",
+    "semantic_hash": ""
+  },
+  "data/eval/chunking-pilot6-reference-v2.json": {
+    "mtime": 1794774084.7904613,
+    "seen": 1794800305.4826715,
+    "ast_hash": "957bc5f7ef755464e05ee2833bb3df36",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/experiment.py": {
+    "mtime": 1794800156.4449558,
+    "seen": 1794800305.4826715,
+    "ast_hash": "5a92244bf6de13d75925b5fb22736e1d",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/structural_metrics.py": {
+    "mtime": 1794800116.6878202,
+    "seen": 1794800305.4826715,
+    "ast_hash": "a5a435117574f3952c8698f3b39daeb5",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/structure.py": {
+    "mtime": 1794800106.3337631,
+    "seen": 1794800305.4826715,
+    "ast_hash": "b95e9113b4a35995593df14d561ada74",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_chunking_experiment.py": {
+    "mtime": 1794799766.1852055,
+    "seen": 1794800305.4826715,
+    "ast_hash": "47640010521bc56ac6c450235e47f882",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_structural_metrics.py": {
+    "mtime": 1794800124.1375055,
+    "seen": 1794800305.4826715,
+    "ast_hash": "fdbaee35ca3181e212cbb607c7d38cb1",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_structure_enhancement.py": {
+    "mtime": 1794800094.6271229,
+    "seen": 1794800305.4826715,
+    "ast_hash": "dd839c0d0bce222788523de2f56444a0",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_structure_review.py": {
+    "mtime": 1794799800.4587588,
+    "seen": 1794800305.4826715,
+    "ast_hash": "97aeac7ddb3c2ab1997774d8dadff664",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_structured_chunks.py": {
+    "mtime": 1794799990.1027687,
+    "seen": 1794800305.4826715,
+    "ast_hash": "0f6059554bab9323535a1c83d556ba8e",
+    "semantic_hash": ""
+  },
+  "docs/research/chunking-pilot6-before-after.md": {
+    "mtime": 1794800273.0449452,
+    "seen": 1794800305.4826715,
+    "ast_hash": "1a33cf239c638711347be7ed65593bd7",
+    "semantic_hash": ""
+  },
+  "docs/research/chunking-pilot6-reference-notes.md": {
+    "mtime": 1794774093.955486,
+    "seen": 1794800305.4826715,
+    "ast_hash": "3a04a89f4827a7c7c47c67d77d81d95a",
+    "semantic_hash": ""
+  },
+  "docs/research/legal-chunking-human-review-20261116.md": {
+    "mtime": 1794773186.260097,
+    "seen": 1794800305.4826715,
+    "ast_hash": "c4c3d2ac83dc0d57e840c4ebc3355d42",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/holdout.py": {
+    "mtime": 1794946580.0594108,
+    "seen": 1794946676.7503364,
+    "ast_hash": "bed85f5fd794845cc7111e418c7f8321",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/holdout_selection.py": {
+    "mtime": 1794946232.6946137,
+    "seen": 1794946276.0522168,
+    "ast_hash": "ec948da16d1f60691420a6a4d93b250f",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/review_audit.py": {
+    "mtime": 1794945877.9981563,
+    "seen": 1794946099.468002,
+    "ast_hash": "8ae53834c41ebbf94163bdb95000b00d",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_holdout.py": {
+    "mtime": 1794946597.1602142,
+    "seen": 1794946676.7503364,
+    "ast_hash": "d6e48ae56fe29bcd8d92796ba42d0a07",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_holdout_selection.py": {
+    "mtime": 1794946232.6955888,
+    "seen": 1794946276.0522168,
+    "ast_hash": "df468aaac514d3d3f71d52ec7a06a4be",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_parser_modes.py": {
+    "mtime": 1794945775.5543704,
+    "seen": 1794946099.468002,
+    "ast_hash": "a706e74bd3314e4b0139f474a04eaeaa",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_review_audit.py": {
+    "mtime": 1794945842.9964156,
+    "seen": 1794946099.468002,
+    "ast_hash": "d1999b2f8fa07d4880084be8b6b69c97",
+    "semantic_hash": ""
+  },
+  "docs/research/chunking-default-contract.md": {
+    "mtime": 1794946609.093576,
+    "seen": 1794946676.7503364,
+    "ast_hash": "2ae9e524f2a368c8581a07a3ab1693aa",
+    "semantic_hash": ""
+  },
+  "docs/research/chunking-human-review-comparison-20261118.md": {
+    "mtime": 1794945902.588233,
+    "seen": 1794946099.4690022,
+    "ast_hash": "d287cf8bb92ad12e4e29d62f27e15ba0",
+    "semantic_hash": ""
+  },
+  "data/eval/chunking-pilot10-selection-20261118.json": {
+    "mtime": 1794946248.6706493,
+    "seen": 1794946276.0522168,
+    "ast_hash": "260a8ef48612d8575c7e8710207cc032",
+    "semantic_hash": ""
+  },
+  "data/eval/chunking-pilot10-source-samples-20261118.json": {
+    "mtime": 1794946400.543891,
+    "seen": 1794946676.7503364,
+    "ast_hash": "0229b28c25a64403f64f541eba71c399",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/source_samples.py": {
+    "mtime": 1794946504.2169251,
+    "seen": 1794946676.7503364,
+    "ast_hash": "7578ec4da76c0b1d5e26e7ec5255654a",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_source_samples.py": {
+    "mtime": 1794946478.6983185,
+    "seen": 1794946676.7503364,
+    "ast_hash": "a84f2f4c9a7d518fea4434dbabee6743",
+    "semantic_hash": ""
+  },
+  "docs/research/chunking-pilot10-source-audit.md": {
+    "mtime": 1794946441.6147146,
+    "seen": 1794946676.7503364,
+    "ast_hash": "d47215f9a83ca4307af732865880ced8",
+    "semantic_hash": ""
+  },
+  "data/eval/chunking-pilot10-review-submission-20261130-v1/audit.json": {
+    "mtime": 1795973492.617337,
+    "seen": 1795973580.7786875,
+    "ast_hash": "bb91f348813f51aa835d37f5be01691a",
+    "semantic_hash": ""
+  },
+  "data/eval/chunking-pilot10-review-submission-20261130-v1/issues.json": {
+    "mtime": 1795973492.6186252,
+    "seen": 1795973580.7786875,
+    "ast_hash": "8e27e03a6a19f84cd27759192d11c32b",
+    "semantic_hash": ""
+  },
+  "data/eval/chunking-pilot10-review-submission-20261130-v1/source-pilot-manifest.json": {
+    "mtime": 1795973492.6132946,
+    "seen": 1795973580.7786875,
+    "ast_hash": "ccd78ebe4e3faea4e217456d1463247f",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/golden.py": {
+    "mtime": 1795973555.637356,
+    "seen": 1795973580.7786875,
+    "ast_hash": "e15dbb9cf0a8c59bab910f6a1a9aad0d",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_golden.py": {
+    "mtime": 1795973472.0892303,
+    "seen": 1795973580.7786875,
+    "ast_hash": "070d76bc9a9756657d773356d9b994a9",
+    "semantic_hash": ""
+  },
+  "docs/research/chunking-pilot10-ab-20261118.md": {
+    "mtime": 1794946759.44545,
+    "seen": 1795973580.7786875,
+    "ast_hash": "237ba4c22fddefa2a973e46a2b3224e4",
+    "semantic_hash": ""
+  },
+  "data/eval/rag-pilot10-golden-draft-v1/case.schema.json": {
+    "mtime": 1795975141.3020337,
+    "seen": 1795975159.1041715,
+    "ast_hash": "13f805f8a4b6878d7492087cef2b2e9b",
+    "semantic_hash": ""
+  },
+  "data/eval/rag-pilot10-golden-draft-v1/manifest.json": {
+    "mtime": 1795975141.3642244,
+    "seen": 1795975159.1041715,
+    "ast_hash": "3178cbf1dc0e38b69a0102809ad98f6a",
+    "semantic_hash": ""
+  },
+  "data/eval/rag-pilot10-golden-draft-v1/seed.json": {
+    "mtime": 1795975141.3020337,
+    "seen": 1795975159.1041715,
+    "ast_hash": "6c23ba624b3b18365d581bb1f6684946",
+    "semantic_hash": ""
+  },
+  "data/eval/rag-pilot10-golden-draft-v1/source-references.json": {
+    "mtime": 1795975141.3020337,
+    "seen": 1795975159.1041715,
+    "ast_hash": "2ca5de49b3acf106b7030ca293fde1c7",
+    "semantic_hash": ""
+  },
+  "data/eval/rag-pilot10-seed-v1.json": {
+    "mtime": 1795975076.6804872,
+    "seen": 1795975159.1041715,
+    "ast_hash": "6c23ba624b3b18365d581bb1f6684946",
+    "semantic_hash": ""
+  },
+  "src/legal_assistant/corpus/rag_golden.py": {
+    "mtime": 1795975427.9939005,
+    "seen": 1795975579.1842508,
+    "ast_hash": "55d262291c73aaf8e0eb09864b17477b",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_rag_golden.py": {
+    "mtime": 1795975417.171272,
+    "seen": 1795975579.1842508,
+    "ast_hash": "24c629df62a7976d3cfe77486722ed5f",
+    "semantic_hash": ""
+  },
+  "data/eval/rag-pilot10-golden-draft-v1/review.html": {
+    "mtime": 1795975141.3020337,
+    "seen": 1795975159.1041715,
+    "ast_hash": "974f9fded80550ce913113b1b8920e9f",
+    "semantic_hash": ""
+  },
+  "docs/research/rag-pilot10-source-authoring-notes.md": {
+    "mtime": 1795975077.949973,
+    "seen": 1795975159.1041715,
+    "ast_hash": "c540bf4c699574ced9f66a79efece2c5",
+    "semantic_hash": ""
+  },
+  ".playwright-mcp/page-2026-11-29T18-02-27-328Z.yml": {
+    "mtime": 1795975347.331823,
+    "seen": 1795975579.1842508,
+    "ast_hash": "f0ae45d35342d2f36212e750f94fd6ef",
+    "semantic_hash": ""
+  },
+  "docs/research/rag-golden-set-guide.md": {
+    "mtime": 1796113501.1396532,
+    "seen": 1796113845.588285,
+    "ast_hash": "b3559a805c7c4bd82f68904de71afeab",
+    "semantic_hash": ""
+  },
+  "data/eval/rag-pilot10-qa-review-audit-20261201.json": {
+    "mtime": 1796113500.67094,
+    "seen": 1796113845.588285,
+    "ast_hash": "12349a877773dbf73648c3353a6ae2e4",
+    "semantic_hash": ""
+  }
+}

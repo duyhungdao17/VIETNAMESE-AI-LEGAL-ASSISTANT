@@ -1,0 +1,140 @@
+{
+  "status": "awaiting_review_field_clarification_not_golden",
+  "submitted_csv_sha256": "df96ac878174f2b002a90abdbb686454c9e93a67aa813b2a49985ef274e61ab0",
+  "issue_count": 11,
+  "issues": [
+    {
+      "csv_row": 157,
+      "chunk_id": "56af416228ec87ab5eca750ae1aea249027a3e2e3896c5088fd8deeda30bc6d3",
+      "document_id": "vbpl:139892",
+      "article": "9",
+      "clause": "1",
+      "submitted_point": "d",
+      "frozen_point": "đ",
+      "source_excerpt": "đ) Công tác đảng, công tác chính trị;",
+      "source_start": 7817,
+      "source_end": 7854
+    },
+    {
+      "csv_row": 164,
+      "chunk_id": "65e52fc446189bd759226d4520ce637e63cfbc41a57316e7f497cc270fbbb647",
+      "document_id": "vbpl:139892",
+      "article": "9",
+      "clause": "2",
+      "submitted_point": "d",
+      "frozen_point": "đ",
+      "source_excerpt": "đ) Chỉ huy, điều hành việc huy động lực lượng dự bị động viên;",
+      "source_start": 8170,
+      "source_end": 8232
+    },
+    {
+      "csv_row": 266,
+      "chunk_id": "30f79348d8b73c253fd3550c6b580ad43055865ad0339076f2ebe3ff8325ba85",
+      "document_id": "vbpl:139892",
+      "article": "27",
+      "clause": "2",
+      "submitted_point": "d",
+      "frozen_point": "đ",
+      "source_excerpt": "đ) Ủy ban nhân dân cấp xã, Ủy ban nhân dân cấp huyện nơi không có đơn vị hành chính cấp xã, cơ quan, tổ chức có trách nhiệm chuyển lệnh gọi nhập ngũ của cấp trên đến từng quân nhân dự bị, quyết định huy động phương tiện kỹ thuật dự bị của Chủ tịch Ủy ban nhân dân cấp tỉnh đến từng chủ phương tiện kỹ thuật dự bị;",
+      "source_start": 26174,
+      "source_end": 26487
+    },
+    {
+      "csv_row": 302,
+      "chunk_id": "ec6d1870e588518205ea7cf5d8de719f38e6dff01203e93c6da13070189c24c0",
+      "document_id": "vbpl:139892",
+      "article": "34",
+      "clause": "1",
+      "submitted_point": "d",
+      "frozen_point": "đ",
+      "source_excerpt": "đ) Bồi thường thiệt hại phương tiện kỹ thuật dự bị và các chi phí khác do đơn vị Quân đội nhân dân huy động phục vụ huấn luyện, diễn tập, kiểm tra sẵn sàng động viên, sẵn sàng chiến đấu;",
+      "source_start": 33062,
+      "source_end": 33248
+    },
+    {
+      "csv_row": 313,
+      "chunk_id": "61e5d7f011aa41ed4eeb1971950c6da63abc9d1126f7fc8fddeb44678dc5e6e0",
+      "document_id": "vbpl:139892",
+      "article": "34",
+      "clause": "2",
+      "submitted_point": "d",
+      "frozen_point": "đ",
+      "source_excerpt": "đ) Tập huấn, in sổ sách, mẫu biểu, bảo đảm trang bị vật chất phục vụ cho công tác xây dựng, huy động lực lượng dự bị động viên.",
+      "source_start": 34219,
+      "source_end": 34346
+    },
+    {
+      "csv_row": 319,
+      "chunk_id": "36eb45f5b763d4cc0dc7b77d4fbfe9b508ac0f9c792d0ccb5b38d7636e8f34f2",
+      "document_id": "vbpl:139892",
+      "article": "34",
+      "clause": "3",
+      "submitted_point": "d",
+      "frozen_point": "đ",
+      "source_excerpt": "đ) Bồi thường thiệt hại phương tiện kỹ thuật dự bị và các chi phí khác do Ủy ban nhân dân cấp tỉnh huy động phục vụ, huấn luyện, diễn tập, kiểm tra sẵn sàng động viên, sẵn sàng chiến đấu và huy động khi chưa đến mức tổng động viên hoặc động viên cục bộ;",
+      "source_start": 34955,
+      "source_end": 35208
+    },
+    {
+      "csv_row": 330,
+      "chunk_id": "59cfd01da8b55f090a0739d85630030be97a7983f6a4f4e67352f48acba5b263",
+      "document_id": "vbpl:139892",
+      "article": "34",
+      "clause": "4",
+      "submitted_point": "d",
+      "frozen_point": "đ",
+      "source_excerpt": "đ) Tập trung, vận chuyển, giao nhận quân nhân dự bị, phương tiện kỹ thuật dự bị.",
+      "source_start": 36432,
+      "source_end": 36512
+    },
+    {
+      "csv_row": 340,
+      "chunk_id": "175f69dd27eacb827a969a902ae0de26a506a184ab0aa4fe69ce10bda572098c",
+      "document_id": "vbpl:139892",
+      "article": "35",
+      "clause": "2",
+      "submitted_point": "d",
+      "frozen_point": "đ",
+      "source_excerpt": "đ) Kiểm tra, thanh tra, xử lý vi phạm, giải quyết khiếu nại, tố cáo, sơ kết, tổng kết, thi đua, khen thưởng về xây dựng, huy động lực lượng dự bị động viên.",
+      "source_start": 37559,
+      "source_end": 37715
+    },
+    {
+      "csv_row": 379,
+      "chunk_id": "5182364d850c75b61b08aa9d4a274d61372e52776b9b3c9d24903cff17fc7090",
+      "document_id": "vbpl:25164",
+      "article": "3",
+      "clause": "1",
+      "submitted_point": "d",
+      "frozen_point": "đ",
+      "source_excerpt": "đ) Được tạo điều kiện làm việc phù hợp với sức khoẻ, nghề nghiệp và các điều kiện khác để phát huy vai trò người cao tuổi;",
+      "source_start": 1111,
+      "source_end": 1233
+    },
+    {
+      "csv_row": 483,
+      "chunk_id": "ffd51b5fb3f3aa3f22fd34491ef8401d1d24b77e733ceeacad6367f0127f8a7d",
+      "document_id": "vbpl:25164",
+      "article": "18",
+      "clause": "2",
+      "submitted_point": "d",
+      "frozen_point": "đ",
+      "source_excerpt": "đ) Cấp dụng cụ, phương tiện hỗ trợ phục hồi chức năng;",
+      "source_start": 12266,
+      "source_end": 12320
+    },
+    {
+      "csv_row": 556,
+      "chunk_id": "6af167cbddb704103cc8a687aebd618199909c627d3422d21f0518292abd1a83",
+      "document_id": "vbpl:25164",
+      "article": "29",
+      "clause": "1",
+      "submitted_point": "d",
+      "frozen_point": "đ",
+      "source_excerpt": "đ) Thực hiện công tác báo cáo về người cao tuổi;",
+      "source_start": 20475,
+      "source_end": 20523
+    }
+  ],
+  "policy": "Preserve submitted CSV and frozen source metadata. No legal reference is repaired or remapped without clarification."
+}

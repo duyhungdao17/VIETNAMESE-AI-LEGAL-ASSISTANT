@@ -3,10 +3,11 @@ from __future__ import annotations
 import json
 import sqlite3
 from collections import Counter
-from datetime import date
+from datetime import date, datetime
 from hashlib import sha256
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 from lxml import html as lxml_html
 from lxml.etree import ParserError
@@ -72,11 +73,26 @@ def audit_dataset(root: Path) -> dict[str, Any]:
             issue(source_id, 'hash_mismatch')
             return None
         valid = True
+        if artifact.get('artifact_id') != 'sha256:' + checked[path]:
+            issue(source_id, 'artifact_id_mismatch')
+            valid = False
         if artifact.get('kind') in {'document_json', 'document_html'} and artifact.get('source_id') != source_id:
             issue(source_id, 'artifact_source_id_mismatch')
             valid = False
         if not artifact.get('source_url') or not artifact.get('fetched_at'):
             issue(source_id, 'missing_provenance')
+            valid = False
+        source_url = artifact.get('source_url')
+        if not isinstance(source_url, str) or urlsplit(source_url).hostname != urlsplit(manifest.get('source_base_url') or '').hostname:
+            issue(source_id, 'source_host_mismatch')
+            valid = False
+        fetched_at = artifact.get('fetched_at')
+        try:
+            parsed_fetched_at = datetime.fromisoformat(fetched_at) if isinstance(fetched_at, str) else None
+        except ValueError:
+            parsed_fetched_at = None
+        if fetched_at and (parsed_fetched_at is None or parsed_fetched_at.tzinfo is None):
+            issue(source_id, 'invalid_fetched_at')
             valid = False
         if artifact.get('http_status') != 200:
             issue(source_id, 'non_200_artifact')
@@ -100,18 +116,32 @@ def audit_dataset(root: Path) -> dict[str, Any]:
             if source_id in seen_ids:
                 issue(source_id, 'duplicate_record_id')
             seen_ids.add(source_id)
+            expected_id = source_id.partition(':')[2]
+            canonical_url = record.get('canonical_url')
+            if not isinstance(canonical_url, str) or urlsplit(canonical_url).path.rstrip('/').rsplit('/', 1)[-1] != expected_id:
+                issue(source_id, 'canonical_url_id_mismatch')
             statuses[str(record.get('source_status_label') or 'unknown')] += 1
             artifacts = record.get('artifacts') or []
             json_refs = [a for a in artifacts if a.get('kind') == 'document_json']
             html_refs = [a for a in artifacts if a.get('kind') == 'document_html']
             if len(json_refs) != 1:
                 issue(source_id, 'json_reference_count')
+            for artifact in json_refs + html_refs:
+                source_url = artifact.get('source_url')
+                if not isinstance(source_url, str) or urlsplit(source_url).path.rstrip('/').rsplit('/', 1)[-1] != expected_id:
+                    issue(source_id, 'artifact_url_id_mismatch')
+            if len(json_refs) == 1 and len(html_refs) == 1 and html_refs[0].get('source_artifact_id') not in (None, json_refs[0].get('artifact_id')):
+                issue(source_id, 'html_source_artifact_mismatch')
             json_data = None
             for artifact in json_refs:
                 payload = artifact_bytes(source_id, artifact)
                 if payload is not None:
                     try:
-                        json_data = json.loads(payload).get('data')
+                        response = json.loads(payload)
+                        if response.get('success') is False or response.get('statusCode') not in (None, 200):
+                            issue(source_id, 'api_response_failed')
+                        else:
+                            json_data = response.get('data')
                     except (UnicodeDecodeError, json.JSONDecodeError, AttributeError):
                         issue(source_id, 'invalid_document_json')
             if len(html_refs) > 1:
@@ -140,13 +170,20 @@ def audit_dataset(root: Path) -> dict[str, Any]:
                 if isinstance(json_data, dict):
                     embedded = json_data.get('documentContent')
                     embedded_html = embedded.get('content') if isinstance(embedded, dict) else None
-                    if isinstance(embedded_html, str) and embedded_html.encode('utf-8') != payload:
+                    if not isinstance(embedded_html, str) or embedded_html.encode('utf-8') != payload:
                         issue(source_id, 'json_html_mismatch')
+                        html_valid = False
             if not html_refs:
                 issue(source_id, 'missing_html')
             if not isinstance(json_data, dict):
                 issue(source_id, 'missing_document_data')
             else:
+                if str(json_data.get('id')) != expected_id:
+                    issue(source_id, 'document_id_mismatch')
+                source_status = record.get('source_status_label')
+                effective_status = json_data.get('effStatus')
+                if source_status and isinstance(effective_status, dict) and effective_status.get('name') and source_status != effective_status['name']:
+                    issue(source_id, 'status_label_mismatch')
                 for field in ('id', 'title', 'docNum', 'docType', 'effStatus'):
                     if not json_data.get(field):
                         issue(source_id, 'missing_' + field)

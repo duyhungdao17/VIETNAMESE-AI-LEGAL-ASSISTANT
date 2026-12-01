@@ -99,6 +99,58 @@ def test_audit_does_not_call_bad_provenance_usable(tmp_path: Path) -> None:
     assert report['counts']['usable_documents'] == 0
 
 
+def test_audit_checks_document_identity_and_status(tmp_path: Path) -> None:
+    root = _fixture(tmp_path, '<p>valid text</p>', {'id': 43, 'effStatus': {'name': 'Hết hiệu lực'}})
+    record = json.loads((root / 'records.jsonl').read_text())
+    record['canonical_url'] = 'https://example.org/99'
+    record['source_status_label'] = 'Còn hiệu lực'
+    record['artifacts'][0]['source_url'] = 'https://example.org/99'
+    record['artifacts'][1]['source_url'] = 'https://example.org/99'
+    record['artifacts'][1]['source_artifact_id'] = 'sha256:wrong'
+    (root / 'records.jsonl').write_text(json.dumps(record) + '\n')
+    counts = audit_dataset(root)['counts']
+    assert counts['document_id_mismatch'] == 1
+    assert counts['canonical_url_id_mismatch'] == 1
+    assert counts['artifact_url_id_mismatch'] == 2
+    assert counts['status_label_mismatch'] == 1
+    assert counts['html_source_artifact_mismatch'] == 1
+
+
+def test_audit_checks_response_and_artifact_provenance(tmp_path: Path) -> None:
+    root = _fixture(tmp_path, '<p>valid text</p>')
+    record = json.loads((root / 'records.jsonl').read_text())
+    record['artifacts'][0]['artifact_id'] = 'sha256:wrong'
+    record['artifacts'][0]['source_url'] = 'https://other.example.org/42'
+    record['artifacts'][0]['fetched_at'] = 'not-a-date'
+    (root / 'records.jsonl').write_text(json.dumps(record) + '\n')
+    artifact_path = root / record['artifacts'][0]['relative_path']
+    payload = json.loads(artifact_path.read_text())
+    payload['success'] = False
+    payload['statusCode'] = 500
+    content = json.dumps(payload).encode()
+    artifact_path.write_bytes(content)
+    record['artifacts'][0]['sha256'] = hashlib.sha256(content).hexdigest()
+    (root / 'records.jsonl').write_text(json.dumps(record) + '\n')
+    counts = audit_dataset(root)['counts']
+    assert counts['artifact_id_mismatch'] == 1
+    assert counts['source_host_mismatch'] == 1
+    assert counts['invalid_fetched_at'] == 1
+    record['artifacts'][0]['artifact_id'] = 'sha256:' + record['artifacts'][0]['sha256']
+    record['artifacts'][0]['source_url'] = 'https://example.org/42'
+    record['artifacts'][0]['fetched_at'] = '2026-01-01T00:00:00Z'
+    (root / 'records.jsonl').write_text(json.dumps(record) + '\n')
+    counts = audit_dataset(root)['counts']
+    assert counts['api_response_failed'] == 1
+
+
+@pytest.mark.parametrize('embedded', ['<p>different</p>', None])
+def test_audit_rejects_html_without_exact_json_content(tmp_path: Path, embedded: str | None) -> None:
+    root = _fixture(tmp_path, '<p>valid text</p>', {'documentContent': {'content': embedded}})
+    counts = audit_dataset(root)['counts']
+    assert counts['json_html_mismatch'] == 1
+    assert counts['usable_documents'] == 0
+
+
 def test_chunking_preserves_verified_path() -> None:
     html = '<p>Ch\u01b0\u01a1ng I</p><p>\u0110i\u1ec1u 1. Ph\u1ea1m vi</p><p>1. Quy t\u1eafc chung.</p><p>a) Vi\u1ec7c th\u1ee9 nh\u1ea5t.</p><p>b) Vi\u1ec7c th\u1ee9 hai.</p>'
     doc = normalize_document('vbpl:42', 'https://example.org/42', 'hash42', {'title': 'sample', 'documentContent': {'content': html}})

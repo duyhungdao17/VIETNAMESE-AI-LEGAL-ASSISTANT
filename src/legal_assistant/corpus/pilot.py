@@ -11,7 +11,7 @@ from .chunking import chunk_document, validate_chunk_coverage
 from .normalize import normalize_document
 
 
-PARSER_VERSION = 'hierarchy-v4'
+PARSER_VERSION = 'hierarchy-v6'
 SELECTION_VERSION = 'all-eligible-strata-v2'
 
 
